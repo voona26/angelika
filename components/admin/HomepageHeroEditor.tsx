@@ -41,7 +41,7 @@ export function HomepageHeroEditor({ onCancel, onSaved }: HomepageHeroEditorProp
   const [isLoading, setIsLoading] = useState(true);
   const [isSaving, setIsSaving] = useState(false);
   const [saveStatus, setSaveStatus] = useState<{ type: 'success' | 'error'; message: string } | null>(null);
-  const [activeSubTab, setActiveSubTab] = useState<'navigation' | 'brand' | 'hero' | 'ctas' | 'media' | 'concierge'>('hero');
+  const [activeSubTab, setActiveSubTab] = useState<'navigation' | 'brand' | 'hero' | 'ctas' | 'media'>('hero');
 
   // File upload state
   const [uploadingTarget, setUploadingTarget] = useState<'hero' | 'logo' | null>(null);
@@ -307,18 +307,7 @@ export function HomepageHeroEditor({ onCancel, onSaved }: HomepageHeroEditorProp
         >
           👑 Brand Logo & Name
         </button>
-        <button
-          type="button"
-          onClick={() => setActiveSubTab('concierge')}
-          className={cn(
-            'px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors',
-            activeSubTab === 'concierge'
-              ? 'bg-[var(--color-gold)] text-[var(--color-ink)] shadow-xs'
-              : 'bg-[var(--color-snow)] text-[var(--color-slate)] hover:text-[var(--color-ink)]'
-          )}
-        >
-          💬 Styling Concierge Badge
-        </button>
+
       </div>
 
       {/* Tab 1: Hero Headlines & Badges */}
@@ -925,60 +914,7 @@ export function HomepageHeroEditor({ onCancel, onSaved }: HomepageHeroEditorProp
         </div>
       )}
 
-      {/* Tab 6: Styling Concierge Badge */}
-      {activeSubTab === 'concierge' && (
-        <div className="space-y-6">
-          <div className="p-4 rounded-lg bg-[var(--color-snow)] border border-[var(--color-whisper)]">
-            <h3 className="text-sm font-semibold text-[var(--color-ink)] mb-1">
-              Bespoke Styling Concierge (Bottom Right Floating Badge)
-            </h3>
-            <p className="text-xs text-[var(--color-slate)]">
-              Edit the floating concierge badge shown in the bottom right corner of Image 1.
-            </p>
-          </div>
 
-          <div className="grid sm:grid-cols-2 gap-4">
-            <Input
-              label="Concierge Title"
-              value={formData.conciergeTitle}
-              onChange={(e) => handleChange('conciergeTitle', e.target.value)}
-              placeholder="Vidhya's Concierge"
-            />
-            <Input
-              label="Concierge Subtitle"
-              value={formData.conciergeSubtitle}
-              onChange={(e) => handleChange('conciergeSubtitle', e.target.value)}
-              placeholder="Bespoke Styling Chat"
-            />
-          </div>
-
-          <Input
-            label="WhatsApp Number (With country code)"
-            value={formData.conciergeWhatsApp}
-            onChange={(e) => handleChange('conciergeWhatsApp', e.target.value)}
-            placeholder="+91 98765 43210"
-            hint="Used when clients tap the concierge button for styling advice"
-          />
-
-          {/* Concierge Badge Preview */}
-          <div className="p-6 rounded-lg bg-zinc-900 flex justify-end">
-            <div className="inline-flex items-center gap-3 px-4 py-2.5 rounded-full bg-black/80 border border-white/10 shadow-xl">
-              <div className="w-8 h-8 rounded-full bg-[var(--color-gold)] text-black flex items-center justify-center font-bold text-xs">
-                💬
-              </div>
-              <div className="flex flex-col items-start pr-2">
-                <span className="text-[10px] font-semibold tracking-wider uppercase text-[var(--color-gold)]">
-                  {formData.conciergeTitle || "Vidhya's Concierge"}
-                </span>
-                <span className="text-[11px] text-zinc-300 font-light">
-                  {formData.conciergeSubtitle || 'Bespoke Styling Chat'}
-                </span>
-              </div>
-              <span className="text-[var(--color-gold)] text-xs">→</span>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Action Footer Buttons */}
       <div className="pt-6 border-t border-[var(--color-whisper)] flex flex-col sm:flex-row items-center justify-between gap-4">

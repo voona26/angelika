@@ -1,7 +1,7 @@
 import { getSiteContent } from '@/lib/actions/site-content';
 import NewArrivalsClient from './NewArrivalsClient';
 
-export const runtime = 'edge';
+export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 export default async function NewArrivalsPage() {

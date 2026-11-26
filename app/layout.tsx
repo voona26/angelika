@@ -1,4 +1,4 @@
-export const runtime = 'edge';
+export const runtime = 'nodejs';
 
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';

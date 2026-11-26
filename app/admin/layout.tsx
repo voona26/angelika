@@ -3,7 +3,7 @@ import { redirect } from 'next/navigation';
 import { ALL_ADMIN_ROLES, requireAdminRole } from '@/lib/supabase/admin-auth';
 import { AdminShell } from './_components/AdminShell';
 
-export const runtime = 'edge';
+export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 export default async function AdminLayout({ children }: { children: ReactNode }) {

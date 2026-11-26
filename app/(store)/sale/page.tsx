@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getSiteContent } from '@/lib/actions/site-content';
 import SaleClient from './SaleClient';
 
-export const runtime = 'edge';
+export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata(): Promise<Metadata> {

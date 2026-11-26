@@ -46,56 +46,57 @@
       {
         "id": "vp-1",
         "name": "Kutch Ajrakh Modal Silk Kurti",
-        "category": "Kurtis",
-        "price": 4999,
-        "originalPrice": 5999,
-        "compare_at_price": 5999,
-        "discount": 17,
-        "image": "/images/products/kurti-ajrakh-1.jpg",
         "slug": "kutch-ajrakh-modal-silk-kurti",
         "badge": "VIDHYA'S PICK",
-        "isVidhyasPick": true
+        "image": "/images/products/kurti-ajrakh-1.jpg",
+        "price": 4999,
+        "category": "Kurtis",
+        "discount": 17,
+        "isVidhyasPick": true,
+        "originalPrice": 5999,
+        "compare_at_price": 5999
       },
       {
         "id": "vp-2",
         "name": "Ivory & Gold Chanderi Angrakha Suit",
-        "category": "Salwars",
-        "price": 7499,
-        "originalPrice": 8999,
-        "compare_at_price": 8999,
-        "discount": 17,
-        "image": "/images/products/salwar-angrakha-1.jpg",
         "slug": "ivory-gold-chanderi-angrakha-suit",
         "badge": "VIDHYA'S PICK",
-        "isVidhyasPick": true
+        "image": "/images/products/salwar-angrakha-1.jpg",
+        "price": 7499,
+        "category": "Salwars",
+        "discount": 17,
+        "isVidhyasPick": true,
+        "originalPrice": 8999,
+        "compare_at_price": 8999
       },
       {
         "id": "vp-3",
         "name": "Heritage Temple Kanjivaram Silk Saree",
-        "category": "Sarees",
-        "price": 14999,
-        "originalPrice": 17999,
-        "compare_at_price": 17999,
-        "discount": 17,
-        "image": "/images/products/saree-kanjivaram-1.jpg",
         "slug": "heritage-temple-kanjivaram-silk-saree",
         "badge": "VIDHYA'S PICK",
-        "isVidhyasPick": true
+        "image": "/images/products/saree-kanjivaram-1.jpg",
+        "price": 14999,
+        "category": "Sarees",
+        "discount": 17,
+        "isVidhyasPick": true,
+        "originalPrice": 17999,
+        "compare_at_price": 17999
       },
       {
         "id": "vp-4",
         "name": "Lucknowi Mukaish Chiffon Saree",
-        "category": "Sarees",
-        "price": 6499,
-        "originalPrice": 7999,
-        "compare_at_price": 7999,
-        "discount": 19,
-        "image": "/images/products/saree-chikankari-1.jpg",
         "slug": "lucknowi-mukaish-chiffon-saree",
         "badge": "VIDHYA'S PICK",
-        "isVidhyasPick": true
+        "image": "/images/products/saree-chikankari-1.jpg",
+        "price": 6499,
+        "category": "Sarees",
+        "discount": 19,
+        "isVidhyasPick": true,
+        "originalPrice": 7999,
+        "compare_at_price": 7999
       }
-    ]
+    ],
+    "hasCustomItems": false
   },
   "categories": {
     "badge": "Curated Collections",
@@ -104,82 +105,82 @@
     "items": [
       {
         "id": "party-wear-dresses",
-        "title": "Party Wear Dresses",
-        "subtitle": "Festive & Evening Ensembles",
-        "image": "/images/category-showcase/showcase-party-wear-dresses.jpg",
-        "href": "/shop?occasion=party",
         "cta": "Explore Dresses",
         "row": 1,
+        "href": "/shop?occasion=party",
+        "image": "/images/category-showcase/showcase-party-wear-dresses.jpg",
+        "title": "Party Wear Dresses",
+        "subtitle": "Festive & Evening Ensembles",
         "imagePosition": "object-center"
       },
       {
         "id": "office-wear-3piece",
-        "title": "Office Wear 3-Piece",
-        "subtitle": "Contemporary Formal Sets",
-        "image": "/images/category-showcase/showcase-office-wear-3piece.jpg",
-        "href": "/shop/salwars?occasion=office",
         "cta": "Shop 3-Piece",
         "row": 1,
+        "href": "/shop/salwars?occasion=office",
+        "image": "/images/category-showcase/showcase-office-wear-3piece.jpg",
+        "title": "Office Wear 3-Piece",
+        "subtitle": "Contemporary Formal Sets",
         "imagePosition": "object-center"
       },
       {
         "id": "coord-sets",
-        "title": "Co-ord Sets",
-        "subtitle": "Modern Matching Ensembles",
-        "image": "/images/category-showcase/showcase-coord-sets.jpg",
-        "href": "/shop/kurtis?type=coord-sets",
         "cta": "Shop Co-ords",
         "row": 1,
+        "href": "/shop/kurtis?type=coord-sets",
+        "image": "/images/category-showcase/showcase-coord-sets.jpg",
+        "title": "Co-ord Sets",
+        "subtitle": "Modern Matching Ensembles",
         "imagePosition": "object-center"
       },
       {
         "id": "lehengas",
-        "title": "Lehengas",
-        "subtitle": "Bridal & Royal Celebrations",
-        "image": "/images/category-showcase/showcase-lehengas.jpg",
-        "href": "/shop/lehengas",
         "cta": "Explore Lehengas",
         "row": 2,
+        "href": "/shop/lehengas",
+        "image": "/images/category-showcase/showcase-lehengas.jpg",
+        "title": "Lehengas",
+        "subtitle": "Bridal & Royal Celebrations",
         "imagePosition": "object-center"
       },
       {
         "id": "daily-wear-sarees",
-        "title": "Daily Wear Sarees",
-        "subtitle": "Lightweight Tissue & Cotton",
-        "image": "/images/category-showcase/showcase-daily-wear-sarees.jpg",
-        "href": "/shop/sarees?occasion=casual",
         "cta": "Shop Daily Sarees",
         "row": 3,
+        "href": "/shop/sarees?occasion=casual",
+        "image": "/images/category-showcase/showcase-daily-wear-sarees.jpg",
+        "title": "Daily Wear Sarees",
+        "subtitle": "Lightweight Tissue & Cotton",
         "imagePosition": "object-center"
       },
       {
         "id": "office-wear-sarees",
-        "title": "Office Wear Sarees",
-        "subtitle": "Sophisticated Silk Drapes",
-        "image": "/images/category-showcase/showcase-office-wear-sarees.jpg",
-        "href": "/shop/sarees?occasion=office",
         "cta": "Shop Office Sarees",
         "row": 3,
+        "href": "/shop/sarees?occasion=office",
+        "image": "/images/category-showcase/showcase-office-wear-sarees.jpg",
+        "title": "Office Wear Sarees",
+        "subtitle": "Sophisticated Silk Drapes",
         "imagePosition": "object-center"
       },
       {
         "id": "party-wear-sarees",
-        "title": "Party Wear Sarees",
-        "subtitle": "Pure Kanjivaram & Banarasi",
-        "image": "/images/category-showcase/showcase-party-wear-sarees.jpg",
-        "href": "/shop/sarees?occasion=party",
         "cta": "Explore Party Sarees",
         "row": 4,
+        "href": "/shop/sarees?occasion=party",
+        "image": "/images/category-showcase/showcase-party-wear-sarees.jpg",
+        "title": "Party Wear Sarees",
+        "subtitle": "Pure Kanjivaram & Banarasi",
         "imagePosition": "object-center"
       },
       {
         "id": "womens-frocks",
-        "title": "Women's Frocks",
-        "subtitle": "Flared Anarkalis & Gowns",
-        "image": "/images/category-showcase/showcase-womens-frocks.jpg",
-        "href": "/shop/salwars?type=anarkali",
         "cta": "Shop Frocks",
         "row": 5,
+        "href": "/shop/salwars?type=anarkali",
+        "image": "/images/category-showcase/showcase-womens-frocks.jpg",
+        "title": "Women's Frocks",
+        "subtitle": "Flared Anarkalis & Gowns",
         "imagePosition": "object-center"
       }
     ]
@@ -195,91 +196,91 @@
     "items": [
       {
         "id": "na-1",
-        "name": "Royal Crimson Zari Bridal Lehenga Set",
-        "category": "Salwars",
-        "price": "28999",
-        "originalPrice": 34999,
-        "image": "/images/collection-lehengas.jpg",
         "href": "/shop/salwars",
+        "name": "Royal Crimson Zari Bridal Lehenga Set",
+        "image": "/images/collection-lehengas.jpg",
+        "price": "28999",
+        "category": "Salwars",
+        "discount": 17,
         "isVidhyasPick": true,
-        "discount": 17
+        "originalPrice": 34999
       },
       {
         "id": "na-2",
-        "name": "Handcrafted Velvet Zardosi Couture Ensemble",
-        "category": "Kurtis",
-        "price": 11999,
-        "originalPrice": 14999,
-        "image": "/images/cat-lehengas.jpg",
         "href": "/shop/kurtis",
+        "name": "Handcrafted Velvet Zardosi Couture Ensemble",
+        "image": "/images/cat-lehengas.jpg",
+        "price": "11999",
+        "category": "Kurtis",
+        "discount": 20,
         "isVidhyasPick": false,
-        "discount": 20
+        "originalPrice": 14999
       },
       {
         "id": "na-3",
-        "name": "Banarasi Silk Brocade Palazzo & Churidar Set",
-        "category": "Salwars",
-        "price": 14499,
-        "originalPrice": 17999,
-        "image": "/images/collection-salwars.jpg",
         "href": "/shop/salwars",
+        "name": "Banarasi Silk Brocade Palazzo & Churidar Set",
+        "image": "/images/collection-salwars.jpg",
+        "price": "14499",
+        "category": "Salwars",
+        "discount": 19,
         "isVidhyasPick": false,
-        "discount": 19
+        "originalPrice": 17999
       },
       {
         "id": "na-4",
-        "name": "Hand-Block Printed Chanderi Cotton Kurti",
-        "category": "Kurtis",
-        "price": 6499,
-        "originalPrice": 7999,
-        "image": "/images/collection-kurtis.jpg",
         "href": "/shop/kurtis",
+        "name": "Hand-Block Printed Chanderi Cotton Kurti",
+        "image": "/images/collection-kurtis.jpg",
+        "price": "6499",
+        "category": "Kurtis",
+        "discount": 19,
         "isVidhyasPick": true,
-        "discount": 19
+        "originalPrice": 7999
       },
       {
         "id": "na-5",
-        "name": "Handwoven Gold Zari Chanderi Saree",
-        "category": "Sarees",
-        "price": 12999,
-        "originalPrice": 15499,
-        "image": "/images/artisan-workshop.jpg",
         "href": "/product/handwoven-gold-zari-chanderi-saree",
+        "name": "Handwoven Gold Zari Chanderi Saree",
+        "image": "/images/artisan-workshop.jpg",
+        "price": "12999",
+        "category": "Sarees",
+        "discount": 16,
         "isVidhyasPick": false,
-        "discount": 16
+        "originalPrice": 15499
       },
       {
         "id": "na-6",
-        "name": "Heritage Temple Kanjivaram Silk Saree",
-        "category": "Sarees",
-        "price": 22499,
-        "originalPrice": 26999,
-        "image": "/images/collection-sarees.jpg",
         "href": "/product/heritage-temple-kanjivaram-silk-saree",
+        "name": "Heritage Temple Kanjivaram Silk Saree",
+        "image": "/images/collection-sarees.jpg",
+        "price": "22499",
+        "category": "Sarees",
+        "discount": 17,
         "isVidhyasPick": true,
-        "discount": 17
+        "originalPrice": 26999
       },
       {
         "id": "na-7",
-        "name": "Lucknowi Mukaish Chikankari Georgette Saree",
-        "category": "Sarees",
-        "price": 15499,
-        "originalPrice": 18999,
-        "image": "/images/cat-sarees.jpg",
         "href": "/product/lucknowi-mukaish-chikankari-georgette-saree",
+        "name": "Lucknowi Mukaish Chikankari Georgette Saree",
+        "image": "/images/cat-sarees.jpg",
+        "price": "15499",
+        "category": "Sarees",
+        "discount": 18,
         "isVidhyasPick": true,
-        "discount": 18
+        "originalPrice": 18999
       },
       {
         "id": "na-8",
-        "name": "Amritsari Hand-Embroidered Phulkari Dupatta",
-        "category": "Dupattas",
-        "price": 3299,
-        "originalPrice": 3999,
-        "image": "/images/collection-dupattas.jpg",
         "href": "/product/amritsari-hand-embroidered-phulkari-dupatta",
+        "name": "Amritsari Hand-Embroidered Phulkari Dupatta",
+        "image": "/images/collection-dupattas.jpg",
+        "price": "3299",
+        "category": "Dupattas",
+        "discount": 18,
         "isVidhyasPick": false,
-        "discount": 18
+        "originalPrice": 3999
       }
     ]
   },
@@ -288,14 +289,16 @@
     "badge": "Curated Ensemble",
     "subtitle": "Click pins on image to explore",
     "lifestyle_image_url": "/images/products/lehenga-bridal-1.jpg",
-    "lifestyle_image_alt": "Festive Elegance Ensemble",
-    "productName": "Mirror Work Lehenga",
+    "lifestyle_image_alt": "Curated Ensemble",
+    "productName": "Mirror Work Lehengas",
     "productPrice": 18999,
-    "productOriginalPrice": 22999,
+    "productOriginalPrice": 23004,
     "productImage": "/images/products/lehenga-mirror-1.jpg",
     "productSlug": "mirror-work-lehenga",
     "pinX": 47,
-    "pinY": 69
+    "pinY": 64,
+    "_updated_at": "2026-11-23T04:48:49.627Z",
+    "_looks_synced_at": "2026-11-23T04:48:49.627Z"
   },
   "lehengas-page": {
     "hero": {
@@ -322,40 +325,40 @@
       "label": "COLLECTIONS:",
       "items": [
         {
-          "slug": "",
+          "href": "/shop",
           "name": "All Collections",
-          "image": "/images/hero-new-couture.jpg",
-          "href": "/shop"
+          "slug": "",
+          "image": "/images/hero-new-couture.jpg"
         },
         {
-          "slug": "kurtis",
+          "href": "/shop/kurtis",
           "name": "Kurtis",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop/kurtis"
+          "slug": "kurtis",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "salwars",
+          "href": "/shop/salwars",
           "name": "Salwars",
-          "image": "/images/collection-salwars.jpg",
-          "href": "/shop/salwars"
+          "slug": "salwars",
+          "image": "/images/collection-salwars.jpg"
         },
         {
-          "slug": "lehengas",
+          "href": "/shop/lehengas",
           "name": "Lehengas",
-          "image": "/images/collection-lehengas.jpg",
-          "href": "/shop/lehengas"
+          "slug": "lehengas",
+          "image": "/images/collection-lehengas.jpg"
         },
         {
-          "slug": "sarees",
+          "href": "/shop/sarees",
           "name": "Sarees",
-          "image": "/images/collection-sarees.jpg",
-          "href": "/shop/sarees"
+          "slug": "sarees",
+          "image": "/images/collection-sarees.jpg"
         },
         {
-          "slug": "dupattas",
+          "href": "/shop/dupattas",
           "name": "Dupattas",
-          "image": "/images/collection-dupattas.jpg",
-          "href": "/shop/dupattas"
+          "slug": "dupattas",
+          "image": "/images/collection-dupattas.jpg"
         }
       ]
     },
@@ -380,18 +383,17 @@
     },
     "products": [
       {
-        "id": "lehenga-1",
-        "name": "Royal Crimson Bridal Zardozi Lehenga",
+        "id": "f92621b7-7a16-462e-b7cb-5d5a894ecfe2",
+        "name": "Midnight Emerald Velvet Reception Lehenga",
         "category": "Lehengas",
-        "style": "Bridal Lehenga Set",
-        "price": 24999,
-        "originalPrice": 29999,
+        "slug": "midnight-emerald-velvet-reception-lehenga",
+        "price": 21500,
+        "originalPrice": 25999,
         "discount": 17,
-        "image": "/images/cat-lehengas.jpg",
-        "slug": "royal-crimson-bridal-zardozi-lehenga",
-        "badge": "NEW",
-        "fabric": "Raw Silk & Velvet",
-        "color": "Red",
+        "image": "/images/products/lehenga-velvet-1.jpg",
+        "style": "Reception Lehenga Set",
+        "fabric": "Micro Velvet",
+        "color": "Green",
         "sizes": [
           "XS",
           "S",
@@ -399,95 +401,72 @@
           "L",
           "XL"
         ],
-        "inStock": true,
-        "isVidhyasPick": true,
-        "rating": 4.8,
-        "reviewCount": 12
-      },
-      {
-        "id": "lehenga-2",
-        "name": "Midnight Emerald Velvet Reception Lehenga",
-        "category": "Lehengas",
-        "style": "Reception Lehenga Set",
-        "price": 21500,
-        "originalPrice": 25999,
-        "discount": 17,
-        "image": "/images/collection-sarees.jpg",
-        "slug": "midnight-emerald-velvet-reception-lehenga",
         "badge": "NEW",
-        "fabric": "Micro Velvet",
-        "color": "Green",
-        "sizes": [
-          "S",
-          "M",
-          "L",
-          "XL"
-        ],
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "lehenga-3",
+        "id": "af2fbc3c-83e5-4cde-9c73-1c7094cf7ab8",
         "name": "Pastel Blush Hand-Painted Organza Lehenga",
         "category": "Lehengas",
-        "style": "Organza Floral Lehenga",
+        "slug": "pastel-blush-hand-painted-organza-lehenga",
         "price": 16499,
         "originalPrice": 19999,
         "discount": 18,
-        "image": "/images/collection-dupattas.jpg",
-        "slug": "pastel-blush-hand-painted-organza-lehenga",
-        "badge": "NEW",
+        "image": "/images/products/lehenga-organza-1.jpg",
+        "style": "Organza Floral Lehenga",
         "fabric": "Pure Organza",
         "color": "Pink",
         "sizes": [
           "XS",
           "S",
           "M",
-          "L"
+          "L",
+          "XL"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "lehenga-4",
+        "id": "ff52af29-f906-4045-91b9-67797cc7d35c",
         "name": "Mustard Gold Gota Patti Sangeet Lehenga",
         "category": "Lehengas",
-        "style": "Sangeet Lehenga Ensemble",
+        "slug": "mustard-gold-gota-patti-sangeet-lehenga",
         "price": 14999,
         "originalPrice": 17999,
         "discount": 17,
-        "image": "/images/collection-salwars.jpg",
-        "slug": "mustard-gold-gota-patti-sangeet-lehenga",
-        "badge": "NEW",
-        "fabric": "Chanderi Silk",
+        "image": "/images/products/lehenga-sangeet-1.jpg",
+        "style": "Sangeet Lehenga Ensemble",
+        "fabric": "Heavy Georgette",
         "color": "Gold",
         "sizes": [
+          "XS",
           "S",
           "M",
           "L",
-          "XL",
-          "Free Size"
+          "XL"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "lehenga-5",
-        "name": "Crimson Silk Flared Twirl Lehenga",
+        "id": "6ec0cf44-bf40-45ab-9ed5-d2560e34b546",
+        "name": "Royal Crimson Bridal Zardozi Lehenga",
         "category": "Lehengas",
-        "style": "Flared Kalidar Lehenga",
-        "price": 18999,
-        "originalPrice": 22999,
+        "slug": "royal-crimson-bridal-zardozi-lehenga",
+        "price": 24999,
+        "originalPrice": 29999,
         "discount": 17,
-        "image": "/images/cat-lehengas.jpg",
-        "slug": "crimson-silk-flared-twirl-lehenga",
-        "badge": "NEW",
+        "image": "/images/products/lehenga-bridal-1.jpg",
+        "style": "Bridal Lehenga Set",
         "fabric": "Raw Silk",
         "color": "Red",
         "sizes": [
@@ -497,89 +476,114 @@
           "L",
           "XL"
         ],
+        "badge": "NEW",
+        "inStock": true,
+        "isVidhyasPick": true,
+        "rating": 4.8,
+        "reviewCount": 12
+      },
+      {
+        "id": "b9b18847-8ec6-4787-80cb-b963f41abf79",
+        "name": "Mirror Work Lehengas",
+        "category": "Lehengas",
+        "slug": "mirror-work-lehenga",
+        "price": 18999,
+        "originalPrice": 23004,
+        "discount": 17,
+        "image": "/images/products/lehenga-mirror-1.jpg",
+        "style": "Lehengas Ensemble",
+        "fabric": "Pure Silk",
+        "color": "Signature Gold",
+        "sizes": [
+          "L",
+          "M",
+          "S"
+        ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       }
-    ]
+    ],
+    "_updated_at": "2026-11-22T06:50:36.944Z"
   },
   "salwars-page": {
     "hero": {
       "badge": "HANDCRAFTED LUXURY EDIT",
       "title": "Salwar Suits & Sets",
-      "titleHighlight": "Suits",
       "description": "Discover our curated collection of handcrafted Indian ethnic couture, featuring intricate zari embroidery, chanderi silks, and flowing silhouettes designed for celebratory moments.",
+      "titleHighlight": "Suits",
       "backgroundImage": "/images/collection-salwars.jpg",
-      "showFeaturedCard": true,
-      "featuredCardImage": "/images/collection-salwars.jpg",
       "featuredCardTag": "CURATED BY VIDHYA",
-      "featuredCardText": "Signature Ensemble • Handcrafted Pieces"
+      "featuredCardText": "Signature Ensemble • Handcrafted Pieces",
+      "showFeaturedCard": true,
+      "featuredCardImage": "/images/collection-salwars.jpg"
     },
     "announcement": {
-      "enabled": true,
-      "badge": "OFFER",
-      "headline": "Festive Special: Complimentary matching dupatta & express bespoke tailoring with every Salwar ensemble.",
       "code": "FESTIVE15",
       "link": "/shop/salwars",
+      "badge": "OFFER",
+      "enabled": true,
+      "headline": "Festive Special: Complimentary matching dupatta & express bespoke tailoring with every Salwar ensemble.",
       "linkText": "Shop Offer →"
     },
     "navigation": {
-      "enabled": true,
-      "label": "COLLECTIONS:",
       "items": [
         {
-          "slug": "",
+          "href": "/shop",
           "name": "All Collections",
-          "image": "/images/hero-new-couture.jpg",
-          "href": "/shop"
+          "slug": "",
+          "image": "/images/hero-new-couture.jpg"
         },
         {
-          "slug": "kurtis",
+          "href": "/shop/kurtis",
           "name": "Kurtis",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop/kurtis"
+          "slug": "kurtis",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "salwars",
+          "href": "/shop/salwars",
           "name": "Salwars",
-          "image": "/images/collection-salwars.jpg",
-          "href": "/shop/salwars"
+          "slug": "salwars",
+          "image": "/images/collection-salwars.jpg"
         },
         {
-          "slug": "lehengas",
+          "href": "/shop/lehengas",
           "name": "Lehengas",
-          "image": "/images/collection-lehengas.jpg",
-          "href": "/shop/lehengas"
+          "slug": "lehengas",
+          "image": "/images/collection-lehengas.jpg"
         },
         {
-          "slug": "sarees",
+          "href": "/shop/sarees",
           "name": "Sarees",
-          "image": "/images/collection-sarees.jpg",
-          "href": "/shop/sarees"
+          "slug": "sarees",
+          "image": "/images/collection-sarees.jpg"
         },
         {
-          "slug": "dupattas",
+          "href": "/shop/dupattas",
           "name": "Dupattas",
-          "image": "/images/collection-dupattas.jpg",
-          "href": "/shop/dupattas"
+          "slug": "dupattas",
+          "image": "/images/collection-dupattas.jpg"
         }
-      ]
+      ],
+      "label": "COLLECTIONS:",
+      "enabled": true
     },
     "sidebar": {
       "title": "FILTER COLLECTION",
-      "categoryTitle": "CATEGORY",
       "activeTag": "ACTIVE COLLECTION",
-      "viewAllText": "View All Collections",
       "viewAllHref": "/shop",
+      "viewAllText": "View All Collections",
       "inStockLabel": "In Stock Only",
+      "categoryTitle": "CATEGORY",
       "vidhyasPicksLabel": "Vidhya's Picks Only"
     },
     "concierge": {
-      "enabled": true,
+      "link": "https://wa.me/919999999999?text=Hi%20Vidhya%2C%20I%20am%20exploring%20Salwars%20at%20Angelika",
       "title": "VIDHYA'S CONCIERGE",
-      "subtitle": "Bespoke Styling Chat",
-      "link": "https://wa.me/919999999999?text=Hi%20Vidhya%2C%20I%20am%20exploring%20Salwars%20at%20Angelika"
+      "enabled": true,
+      "subtitle": "Bespoke Styling Chat"
     },
     "seo": {
       "metaTitle": "Salwar Suits & Sets | Handcrafted Designer Ethnic Wear - Angelika Fashions",
@@ -587,138 +591,40 @@
     },
     "products": [
       {
-        "id": "salwar-1",
+        "id": "4b205134-703a-494e-8489-c111ac0cbcc3",
         "name": "Ivory & Gold Chanderi Angrakha Suit",
         "category": "Salwars",
-        "style": "Angrakha Suit Set",
-        "price": 7499,
+        "slug": "ivory-gold-chanderi-angrakha-suit",
+        "price": 7490,
         "originalPrice": 8999,
         "discount": 17,
         "image": "/images/products/salwar-angrakha-1.jpg",
-        "slug": "ivory-gold-chanderi-angrakha-suit",
-        "badge": "NEW",
+        "style": "Angrakha Suit Set",
         "fabric": "Chanderi Silk",
         "color": "Ivory",
         "sizes": [
-          "XS",
           "S",
           "M",
           "L",
           "XL"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 18
       },
       {
-        "id": "salwar-2",
-        "name": "Banarasi Silk Brocade Palazzo & Churidar Set",
-        "category": "Salwars",
-        "style": "Palazzo Set",
-        "price": 14499,
-        "originalPrice": 17999,
-        "discount": 19,
-        "image": "/images/collection-salwars.jpg",
-        "slug": "banarasi-silk-brocade-palazzo-churidar-set",
-        "badge": "NEW",
-        "fabric": "Banarasi Silk",
-        "color": "Gold",
-        "sizes": [
-          "S",
-          "M",
-          "L",
-          "XL"
-        ],
-        "inStock": true,
-        "isVidhyasPick": false,
-        "rating": 4.8,
-        "reviewCount": 22
-      },
-      {
-        "id": "salwar-3",
-        "name": "Royal Velvet Zardosi Handcrafted Anarkali Suit",
-        "category": "Salwars",
-        "style": "Anarkali Set",
-        "price": 18499,
-        "originalPrice": 21999,
-        "discount": 16,
-        "image": "/images/cat-lehengas.jpg",
-        "slug": "royal-velvet-zardosi-anarkali-suit",
-        "badge": "NEW",
-        "fabric": "Silk Velvet",
-        "color": "Red",
-        "sizes": [
-          "M",
-          "L",
-          "XL"
-        ],
-        "inStock": true,
-        "isVidhyasPick": true,
-        "rating": 4.8,
-        "reviewCount": 26
-      },
-      {
-        "id": "salwar-4",
-        "name": "Lucknowi Chikankari Georgette Sharara Set",
-        "category": "Salwars",
-        "style": "Sharara Ensemble",
-        "price": 9999,
-        "originalPrice": 12499,
-        "discount": 20,
-        "image": "/images/collection-kurtis.jpg",
-        "slug": "lucknowi-chikankari-georgette-sharara-set",
-        "badge": "NEW",
-        "fabric": "Pure Georgette",
-        "color": "Pink",
-        "sizes": [
-          "XS",
-          "S",
-          "M",
-          "L"
-        ],
-        "inStock": true,
-        "isVidhyasPick": false,
-        "rating": 4.8,
-        "reviewCount": 30
-      },
-      {
-        "id": "salwar-5",
-        "name": "Emerald Green Gota Patti Chanderi Suit",
-        "category": "Salwars",
-        "style": "Straight Suit Set",
-        "price": 8499,
-        "originalPrice": 9999,
-        "discount": 15,
-        "image": "/images/hero-new-couture.jpg",
-        "slug": "emerald-green-gota-patti-chanderi-suit",
-        "badge": "NEW",
-        "fabric": "Chanderi Silk",
-        "color": "Green",
-        "sizes": [
-          "S",
-          "M",
-          "L",
-          "XL",
-          "XXL"
-        ],
-        "inStock": true,
-        "isVidhyasPick": true,
-        "rating": 4.8,
-        "reviewCount": 34
-      },
-      {
-        "id": "salwar-6",
+        "id": "3d203e90-c86a-4fea-b799-f2e095253498",
         "name": "Royal Indigo Pure Raw Silk Straight Suit",
         "category": "Salwars",
-        "style": "Straight Suit Set",
+        "slug": "royal-indigo-pure-raw-silk-straight-suit",
         "price": 8999,
         "originalPrice": 10499,
         "discount": 14,
-        "image": "/images/collection-sarees.jpg",
-        "slug": "royal-indigo-pure-raw-silk-straight-suit",
-        "badge": "NEW",
-        "fabric": "Silk",
+        "image": "/images/products/salwar-rawsilk-1.jpg",
+        "style": "Straight Suit Set",
+        "fabric": "Pure Raw Silk",
         "color": "Blue",
         "sizes": [
           "S",
@@ -726,136 +632,85 @@
           "L",
           "XL"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "salwar-7",
-        "name": "Ivory & Gold Chanderi Angrakha Suit (Heritage Edition)",
-        "category": "Salwars",
-        "style": "Angrakha Suit Set",
-        "price": 7499,
-        "originalPrice": 8999,
-        "discount": 17,
-        "image": "/images/products/salwar-angrakha-1.jpg",
-        "slug": "ivory-gold-chanderi-angrakha-suit-heritage",
-        "badge": "NEW",
-        "fabric": "Chanderi Silk",
-        "color": "Gold",
-        "sizes": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "XL"
-        ],
-        "inStock": true,
-        "isVidhyasPick": true,
-        "rating": 4.8,
-        "reviewCount": 12
-      },
-      {
-        "id": "salwar-8",
-        "name": "Pastel Powder Blue Organza Dupatta Suit Set",
-        "category": "Salwars",
-        "style": "Palazzo Set",
-        "price": 6999,
-        "originalPrice": 8499,
-        "discount": 18,
-        "image": "/images/collection-dupattas.jpg",
-        "slug": "pastel-powder-blue-organza-suit-set",
-        "badge": "NEW",
-        "fabric": "Organza",
-        "color": "Blue",
-        "sizes": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "XL"
-        ],
-        "inStock": true,
-        "isVidhyasPick": false,
-        "rating": 4.8,
-        "reviewCount": 38
-      },
-      {
-        "id": "salwar-9",
+        "id": "92a53221-6af5-435e-a04f-88a62f761550",
         "name": "Chiffon Anarkali Set",
         "category": "Salwars",
-        "style": "Anarkali Set",
+        "slug": "chiffon-anarkali-set",
         "price": 5499,
         "originalPrice": 6899,
         "discount": 20,
-        "image": "/images/cat-salwars.jpg",
-        "slug": "chiffon-anarkali-set",
-        "badge": "NEW",
+        "image": "/images/products/salwar-anarkali-1.jpg",
+        "style": "Anarkali Set",
         "fabric": "Chiffon",
         "color": "Pink",
         "sizes": [
-          "S",
-          "M",
-          "L",
           "XL",
-          "Free Size"
+          "L",
+          "M",
+          "S"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "salwar-10",
+        "id": "7866d55d-3eb2-4865-9d28-a861cc84308d",
         "name": "Silk Palazzo Set",
         "category": "Salwars",
-        "style": "Palazzo Set",
+        "slug": "silk-palazzo-set",
         "price": 5999,
         "originalPrice": 7499,
         "discount": 20,
-        "image": "/images/vp-jan-3.jpg",
-        "slug": "silk-palazzo-set",
-        "badge": "NEW",
+        "image": "/images/products/salwar-palazzo-1.jpg",
+        "style": "Palazzo Set",
         "fabric": "Silk",
         "color": "Purple",
         "sizes": [
-          "S",
-          "M",
           "L",
-          "XL"
+          "M",
+          "S"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "salwar-11",
+        "id": "ce57e869-6990-4b84-b48e-b44e00fa9e89",
         "name": "Sharara Set",
         "category": "Salwars",
-        "style": "Sharara Ensemble",
+        "slug": "sharara-set-navy",
         "price": 7499,
         "originalPrice": 9299,
         "discount": 19,
-        "image": "/images/collection-kurtis.jpg",
-        "slug": "sharara-set",
-        "badge": "NEW",
-        "fabric": "Cotton",
-        "color": "Red",
+        "image": "/images/products/salwar-sharara-1.jpg",
+        "style": "Salwars Ensemble",
+        "fabric": "Pure Silk",
+        "color": "Signature Gold",
         "sizes": [
-          "XS",
-          "S",
-          "M",
           "L",
-          "XL"
+          "M",
+          "S"
         ],
+        "badge": "",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       }
-    ]
+    ],
+    "_updated_at": "2026-11-23T04:56:25.324Z",
+    "_products_synced_at": "2026-11-23T04:56:25.324Z"
   },
   "sarees-page": {
     "hero": {
@@ -882,40 +737,40 @@
       "label": "COLLECTIONS:",
       "items": [
         {
-          "slug": "",
+          "href": "/shop",
           "name": "All Collections",
-          "image": "/images/hero-new-couture.jpg",
-          "href": "/shop"
+          "slug": "",
+          "image": "/images/hero-new-couture.jpg"
         },
         {
-          "slug": "kurtis",
+          "href": "/shop/kurtis",
           "name": "Kurtis",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop/kurtis"
+          "slug": "kurtis",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "salwars",
+          "href": "/shop/salwars",
           "name": "Salwars",
-          "image": "/images/collection-salwars.jpg",
-          "href": "/shop/salwars"
+          "slug": "salwars",
+          "image": "/images/collection-salwars.jpg"
         },
         {
-          "slug": "lehengas",
+          "href": "/shop/lehengas",
           "name": "Lehengas",
-          "image": "/images/collection-lehengas.jpg",
-          "href": "/shop/lehengas"
+          "slug": "lehengas",
+          "image": "/images/collection-lehengas.jpg"
         },
         {
-          "slug": "sarees",
+          "href": "/shop/sarees",
           "name": "Sarees",
-          "image": "/images/collection-sarees.jpg",
-          "href": "/shop/sarees"
+          "slug": "sarees",
+          "image": "/images/collection-sarees.jpg"
         },
         {
-          "slug": "dupattas",
+          "href": "/shop/dupattas",
           "name": "Dupattas",
-          "image": "/images/collection-dupattas.jpg",
-          "href": "/shop/dupattas"
+          "slug": "dupattas",
+          "image": "/images/collection-dupattas.jpg"
         }
       ]
     },
@@ -940,132 +795,133 @@
     },
     "products": [
       {
-        "id": "saree-1",
+        "id": "8cedae89-55a3-4b62-9813-cee22e94bb5c",
         "name": "Heritage Temple Kanjivaram Silk Saree",
         "category": "Sarees",
-        "style": "Kanjivaram Saree",
+        "slug": "heritage-temple-kanjivaram-silk-saree",
         "price": 22499,
         "originalPrice": 26999,
         "discount": 17,
         "image": "/images/products/saree-kanjivaram-1.jpg",
-        "slug": "heritage-temple-kanjivaram-silk-saree",
-        "badge": "NEW",
-        "fabric": "Silk",
+        "style": "Kanjivaram Saree",
+        "fabric": "100% Pure Kanjivaram Silk",
         "color": "Purple",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "saree-2",
+        "id": "b4c2a4bf-3f3e-4bc5-81fd-0f4d0cfdb72a",
         "name": "Handwoven Gold Zari Chanderi Saree",
         "category": "Sarees",
-        "style": "Chanderi Saree",
+        "slug": "handwoven-gold-zari-chanderi-saree",
         "price": 12999,
         "originalPrice": 15499,
         "discount": 16,
         "image": "/images/products/saree-chanderi-1.jpg",
-        "slug": "handwoven-gold-zari-chanderi-saree",
-        "badge": "NEW",
-        "fabric": "Chanderi",
+        "style": "Chanderi Saree",
+        "fabric": "Chanderi Silk-Cotton",
         "color": "Green",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "saree-3",
+        "id": "090b9b6e-dea9-4c06-9ac2-a47d219cfe7a",
         "name": "Lucknowi Mukaish Chikankari Georgette Saree",
         "category": "Sarees",
-        "style": "Chikankari Georgette Saree",
+        "slug": "lucknowi-mukaish-chikankari-georgette-saree",
         "price": 15499,
         "originalPrice": 18999,
         "discount": 18,
         "image": "/images/products/saree-chikankari-1.jpg",
-        "slug": "lucknowi-mukaish-chikankari-georgette-saree",
-        "badge": "NEW",
-        "fabric": "Georgette",
+        "style": "Chikankari Georgette Saree",
+        "fabric": "Viscose Georgette",
         "color": "Teal Blue",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "saree-4",
+        "id": "4dff7ea4-823c-4c98-ab56-74fbff01ffa9",
         "name": "Mulberry Silk Saree",
         "category": "Sarees",
-        "style": "Classic Silk Saree",
+        "slug": "mulberry-silk-saree",
         "price": 7999,
         "originalPrice": 9999,
         "discount": 20,
         "image": "/images/products/saree-mulberry-1.jpg",
-        "slug": "mulberry-silk-saree",
-        "badge": "NEW",
+        "style": "Classic Silk Saree",
         "fabric": "Silk",
         "color": "Plum",
         "sizes": [
           "Free Size"
         ],
-        "inStock": true,
-        "isVidhyasPick": false,
-        "rating": 4.8,
-        "reviewCount": 12
-      },
-      {
-        "id": "saree-5",
-        "name": "Vintage Floral Banarasi Brocade Silk Saree",
-        "category": "Sarees",
-        "style": "Banarasi Brocade Saree",
-        "price": 18999,
-        "originalPrice": 23499,
-        "discount": 19,
-        "image": "/images/products/saree-banarasi-1.jpg",
-        "slug": "vintage-floral-banarasi-brocade-silk-saree",
         "badge": "NEW",
-        "fabric": "Silk",
-        "color": "Multicolor Floral",
-        "sizes": [
-          "Free Size"
-        ],
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "saree-6",
-        "name": "Hand-Painted Pure Organza Silk Saree",
+        "id": "8ddf1fcc-26b8-49d7-b796-4818679f0742",
+        "name": "Banarasi Tissue Saree",
         "category": "Sarees",
-        "style": "Floral Organza Saree",
-        "price": 13999,
-        "originalPrice": 16999,
-        "discount": 18,
-        "image": "/images/products/saree-organza-1.jpg",
-        "slug": "hand-painted-pure-organza-silk-saree",
-        "badge": "NEW",
-        "fabric": "Organza",
-        "color": "Pink",
+        "slug": "banarasi-tissue-saree",
+        "price": 12999,
+        "originalPrice": 15999,
+        "discount": 19,
+        "image": "/images/products/saree-banarasi-1.jpg",
+        "style": "Sarees Ensemble",
+        "fabric": "Pure Silk",
+        "color": "Signature Gold",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
+        "inStock": true,
+        "isVidhyasPick": true,
+        "rating": 4.8,
+        "reviewCount": 12
+      },
+      {
+        "id": "2c4da2cf-8264-40c2-922f-713f1ec5eda5",
+        "name": "Organza Saree Set",
+        "category": "Sarees",
+        "slug": "organza-saree-set",
+        "price": 8999,
+        "originalPrice": 10999,
+        "discount": 18,
+        "image": "/images/products/saree-organza-1.jpg",
+        "style": "Sarees Ensemble",
+        "fabric": "Pure Silk",
+        "color": "Signature Gold",
+        "sizes": [
+          "Free Size"
+        ],
+        "badge": "",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       }
-    ]
+    ],
+    "_updated_at": "2026-11-22T06:55:27.222Z"
   },
   "dupattas-page": {
     "hero": {
@@ -1092,40 +948,40 @@
       "label": "COLLECTIONS:",
       "items": [
         {
-          "slug": "",
+          "href": "/shop",
           "name": "ALL COLLECTIONS",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop"
+          "slug": "",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "kurtis",
+          "href": "/shop/kurtis",
           "name": "KURTIS",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop/kurtis"
+          "slug": "kurtis",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "salwars",
+          "href": "/shop/salwars",
           "name": "SALWARS",
-          "image": "/images/collection-salwars.jpg",
-          "href": "/shop/salwars"
+          "slug": "salwars",
+          "image": "/images/collection-salwars.jpg"
         },
         {
-          "slug": "lehengas",
+          "href": "/shop/lehengas",
           "name": "LEHENGAS",
-          "image": "/images/collection-lehengas.jpg",
-          "href": "/shop/lehengas"
+          "slug": "lehengas",
+          "image": "/images/collection-lehengas.jpg"
         },
         {
-          "slug": "sarees",
+          "href": "/shop/sarees",
           "name": "SAREES",
-          "image": "/images/cat-sarees.jpg",
-          "href": "/shop/sarees"
+          "slug": "sarees",
+          "image": "/images/cat-sarees.jpg"
         },
         {
-          "slug": "dupattas",
+          "href": "/shop/dupattas",
           "name": "DUPATTAS",
-          "image": "/images/collection-dupattas.jpg",
-          "href": "/shop/dupattas"
+          "slug": "dupattas",
+          "image": "/images/collection-dupattas.jpg"
         }
       ]
     },
@@ -1150,111 +1006,112 @@
     },
     "products": [
       {
-        "id": "dupatta-1",
+        "id": "5f6646db-23bd-4002-ad53-ca7b5e81fa99",
         "name": "Royal Gold Banarasi Katan Silk Dupatta",
         "category": "Dupattas",
-        "style": "Banarasi Kadhwa",
+        "slug": "royal-gold-banarasi-katan-silk-dupatta",
         "price": 4499,
         "originalPrice": 5499,
         "discount": 18,
         "image": "/images/products/dupatta-banarasi-1.jpg",
-        "slug": "royal-gold-banarasi-katan-silk-dupatta",
-        "badge": "NEW",
-        "fabric": "Silk",
+        "style": "Banarasi Kadhwa",
+        "fabric": "Pure Katan Silk",
         "color": "Gold",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "dupatta-2",
+        "id": "66cf1631-b277-4d65-a2cb-081fbd98985b",
         "name": "Amritsari Hand-Embroidered Phulkari Dupatta",
         "category": "Dupattas",
-        "style": "Hand-Embroidered Phulkari",
+        "slug": "amritsari-hand-embroidered-phulkari-dupatta",
         "price": 3299,
         "originalPrice": 3999,
         "discount": 18,
         "image": "/images/products/dupatta-phulkari-1.jpg",
-        "slug": "amritsari-hand-embroidered-phulkari-dupatta",
-        "badge": "NEW",
-        "fabric": "Georgette",
+        "style": "Hand-Embroidered Phulkari",
+        "fabric": "Pure Georgette",
         "color": "Multicolor",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "dupatta-3",
+        "id": "60dcd1ae-4344-48e6-bb85-807466a7b058",
         "name": "Chanderi Silk Gota Border Dupatta",
         "category": "Dupattas",
-        "style": "Gota Kinari Border",
+        "slug": "chanderi-silk-gota-border-dupatta",
         "price": 2799,
         "originalPrice": 3299,
         "discount": 15,
         "image": "/images/products/dupatta-chanderi-1.jpg",
-        "slug": "chanderi-silk-gota-border-dupatta",
-        "badge": "NEW",
-        "fabric": "Chanderi",
+        "style": "Gota Kinari Border",
+        "fabric": "Chanderi Cotton-Silk",
         "color": "Mustard Gold",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": true,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "dupatta-4",
+        "id": "211c5381-0a2c-4810-86a7-88280cfee012",
         "name": "Pearl Scalloped Organza Dupatta",
         "category": "Dupattas",
-        "style": "Laser-Cut Scallop",
+        "slug": "pearl-scalloped-organza-dupatta",
         "price": 3899,
         "originalPrice": 4499,
         "discount": 13,
         "image": "/images/products/dupatta-organza-1.jpg",
-        "slug": "pearl-scalloped-organza-dupatta",
-        "badge": "NEW",
-        "fabric": "Organza",
+        "style": "Laser-Cut Scallop",
+        "fabric": "Tissue Organza",
         "color": "Ivory",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       },
       {
-        "id": "dupatta-5",
+        "id": "c2e3e697-efa6-4c26-bd7e-e5f4d2216936",
         "name": "Embroidered Dupatta",
         "category": "Dupattas",
-        "style": "Gota Patti Festive",
+        "slug": "embroidered-dupatta",
         "price": 1499,
         "originalPrice": 1999,
         "discount": 25,
         "image": "/images/products/dupatta-embroidered-1.jpg",
-        "slug": "embroidered-dupatta",
-        "badge": "NEW",
+        "style": "Gota Patti Festive",
         "fabric": "Cotton",
         "color": "Green",
         "sizes": [
           "Free Size"
         ],
+        "badge": "NEW",
         "inStock": true,
         "isVidhyasPick": false,
         "rating": 4.8,
         "reviewCount": 12
       }
-    ]
+    ],
+    "_updated_at": "2026-11-22T06:59:21.258Z"
   },
   "new-arrivals-page": {
     "header": {
@@ -1281,485 +1138,486 @@
     "products": [
       {
         "id": "new-1",
-        "slug": "hand-block-printed-kurti",
         "name": "All Silk Saree",
-        "price": 2000,
-        "originalPrice": 2000,
-        "image": "/images/new-1.jpg",
-        "color": "Crimson",
-        "colorHex": "#DC143C",
-        "category": "All",
-        "discount": 0,
-        "isNew": true,
-        "isTrending": true,
-        "inStock": true,
+        "slug": "hand-block-printed-kurti",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Crimson",
+        "image": "/images/new-1.jpg",
+        "isNew": true,
+        "price": 2000,
+        "inStock": true,
+        "category": "All",
+        "colorHex": "#DC143C",
+        "discount": 0,
+        "isTrending": true,
+        "originalPrice": 2000
       },
       {
         "id": "new-2",
-        "slug": "velvet-kurti-set",
         "name": "Sarees Cotton Lehenga Set",
-        "price": 2500,
-        "originalPrice": 2778,
-        "image": "/images/new-2.jpg",
-        "color": "Emerald",
-        "colorHex": "#1B7A3D",
-        "category": "Sarees",
-        "discount": 10,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "velvet-kurti-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Emerald",
+        "image": "/images/new-2.jpg",
+        "isNew": true,
+        "price": 2500,
+        "inStock": true,
+        "category": "Sarees",
+        "colorHex": "#1B7A3D",
+        "discount": 10,
+        "isTrending": false,
+        "originalPrice": 2778
       },
       {
         "id": "new-3",
-        "slug": "chanderi-cotton-kurti",
         "name": "Lehengas Chiffon Kurti",
-        "price": 3000,
-        "originalPrice": 3529,
-        "image": "/images/new-3.jpg",
-        "color": "Navy",
-        "colorHex": "#1E3A8A",
-        "category": "Lehengas",
-        "discount": 15,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "chanderi-cotton-kurti",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Navy",
+        "image": "/images/new-3.jpg",
+        "isNew": true,
+        "price": 3000,
+        "inStock": true,
+        "category": "Lehengas",
+        "colorHex": "#1E3A8A",
+        "discount": 15,
+        "isTrending": false,
+        "originalPrice": 3529
       },
       {
         "id": "new-4",
-        "slug": "gota-patti-kurta",
         "name": "Kurtis Organza Salwar Suit",
-        "price": 3500,
-        "originalPrice": 4375,
-        "image": "/images/new-4.jpg",
-        "color": "Gold",
-        "colorHex": "#C9A84C",
-        "category": "Kurtis",
-        "discount": 20,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "gota-patti-kurta",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Gold",
+        "image": "/images/new-4.jpg",
+        "isNew": true,
+        "price": 3500,
+        "inStock": true,
+        "category": "Kurtis",
+        "colorHex": "#C9A84C",
+        "discount": 20,
+        "isTrending": false,
+        "originalPrice": 4375
       },
       {
         "id": "new-5",
-        "slug": "chiffon-anarkali-set",
         "name": "Salwars Velvet Dupatta",
-        "price": 4000,
-        "originalPrice": 5333,
-        "image": "/images/new-5.jpg",
-        "color": "Ivory",
-        "colorHex": "#FFFFF0",
-        "category": "Salwars",
-        "discount": 25,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "chiffon-anarkali-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Ivory",
+        "image": "/images/new-5.jpg",
+        "isNew": true,
+        "price": 4000,
+        "inStock": true,
+        "category": "Salwars",
+        "colorHex": "#FFFFF0",
+        "discount": 25,
+        "isTrending": false,
+        "originalPrice": 5333
       },
       {
         "id": "new-6",
-        "slug": "silk-palazzo-set",
         "name": "Dupattas Banarasi Gown",
-        "price": 4500,
-        "originalPrice": 6429,
-        "image": "/images/new-6.jpg",
-        "color": "Sage",
-        "colorHex": "#8A9A5B",
-        "category": "Dupattas",
-        "discount": 30,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "silk-palazzo-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Sage",
+        "image": "/images/new-6.jpg",
+        "isNew": true,
+        "price": 4500,
+        "inStock": true,
+        "category": "Dupattas",
+        "colorHex": "#8A9A5B",
+        "discount": 30,
+        "isTrending": false,
+        "originalPrice": 6429
       },
       {
         "id": "new-7",
-        "slug": "sharara-set-navy",
         "name": "Gowns Chanderi Anarkali",
-        "price": 5000,
-        "originalPrice": 5000,
-        "image": "/images/new-7.jpg",
-        "color": "Lavender",
-        "colorHex": "#967BB6",
-        "category": "Gowns",
-        "discount": 0,
-        "isNew": true,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "sharara-set-navy",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Lavender",
+        "image": "/images/new-7.jpg",
+        "isNew": true,
+        "price": 5000,
+        "inStock": true,
+        "category": "Gowns",
+        "colorHex": "#967BB6",
+        "discount": 0,
+        "isTrending": false,
+        "originalPrice": 5000
       },
       {
         "id": "new-8",
-        "slug": "mirror-work-lehenga",
         "name": "Co-ords Handloom Co-ord Set",
-        "price": 5500,
-        "originalPrice": 6111,
-        "image": "/images/new-8.jpg",
-        "color": "Coral",
-        "colorHex": "#FF6F61",
-        "category": "Co-ords",
-        "discount": 10,
-        "isNew": true,
-        "isTrending": true,
-        "inStock": true,
+        "slug": "mirror-work-lehenga",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Coral",
+        "image": "/images/new-8.jpg",
+        "isNew": true,
+        "price": 5500,
+        "inStock": true,
+        "category": "Co-ords",
+        "colorHex": "#FF6F61",
+        "discount": 10,
+        "isTrending": true,
+        "originalPrice": 6111
       },
       {
         "id": "new-9",
-        "slug": "mulberry-silk-saree",
         "name": "Accessories Silk Saree",
-        "price": 6000,
-        "originalPrice": 7059,
-        "image": "/images/new-9.jpg",
-        "color": "Charcoal",
-        "colorHex": "#36454F",
-        "category": "Accessories",
-        "discount": 15,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "mulberry-silk-saree",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Charcoal",
+        "image": "/images/new-9.jpg",
+        "isNew": false,
+        "price": 6000,
+        "inStock": true,
+        "category": "Accessories",
+        "colorHex": "#36454F",
+        "discount": 15,
+        "isTrending": false,
+        "originalPrice": 7059
       },
       {
         "id": "new-10",
-        "slug": "banarasi-tissue-saree",
         "name": "All Cotton Lehenga Set",
-        "price": 6500,
-        "originalPrice": 8125,
-        "image": "/images/new-10.jpg",
-        "color": "Rose",
-        "colorHex": "#FF66CC",
-        "category": "All",
-        "discount": 20,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "banarasi-tissue-saree",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Rose",
+        "image": "/images/new-10.jpg",
+        "isNew": false,
+        "price": 6500,
+        "inStock": true,
+        "category": "All",
+        "colorHex": "#FF66CC",
+        "discount": 20,
+        "isTrending": false,
+        "originalPrice": 8125
       },
       {
         "id": "new-11",
-        "slug": "organza-saree-set",
         "name": "Sarees Chiffon Kurti",
-        "price": 7000,
-        "originalPrice": 9333,
-        "image": "/images/new-11.jpg",
-        "color": "Teal",
-        "colorHex": "#008080",
-        "category": "Sarees",
-        "discount": 25,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "organza-saree-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Teal",
+        "image": "/images/new-11.jpg",
+        "isNew": false,
+        "price": 7000,
+        "inStock": true,
+        "category": "Sarees",
+        "colorHex": "#008080",
+        "discount": 25,
+        "isTrending": false,
+        "originalPrice": 9333
       },
       {
         "id": "new-12",
-        "slug": "embroidered-dupatta",
         "name": "Lehengas Organza Salwar Suit",
-        "price": 7500,
-        "originalPrice": 10714,
-        "image": "/images/new-12.jpg",
-        "color": "Amber",
-        "colorHex": "#FFBF00",
-        "category": "Lehengas",
-        "discount": 30,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "embroidered-dupatta",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Amber",
+        "image": "/images/new-12.jpg",
+        "isNew": false,
+        "price": 7500,
+        "inStock": true,
+        "category": "Lehengas",
+        "colorHex": "#FFBF00",
+        "discount": 30,
+        "isTrending": false,
+        "originalPrice": 10714
       },
       {
         "id": "new-13",
-        "slug": "hand-block-printed-kurti",
         "name": "Kurtis Velvet Dupatta",
-        "price": 8000,
-        "originalPrice": 8000,
-        "image": "/images/new-1.jpg",
-        "color": "Crimson",
-        "colorHex": "#DC143C",
-        "category": "Kurtis",
-        "discount": 0,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "hand-block-printed-kurti",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Crimson",
+        "image": "/images/new-1.jpg",
+        "isNew": false,
+        "price": 8000,
+        "inStock": true,
+        "category": "Kurtis",
+        "colorHex": "#DC143C",
+        "discount": 0,
+        "isTrending": false,
+        "originalPrice": 8000
       },
       {
         "id": "new-14",
-        "slug": "velvet-kurti-set",
         "name": "Salwars Banarasi Gown",
-        "price": 8500,
-        "originalPrice": 9444,
-        "image": "/images/new-2.jpg",
-        "color": "Emerald",
-        "colorHex": "#1B7A3D",
-        "category": "Salwars",
-        "discount": 10,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "velvet-kurti-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Emerald",
+        "image": "/images/new-2.jpg",
+        "isNew": false,
+        "price": 8500,
+        "inStock": true,
+        "category": "Salwars",
+        "colorHex": "#1B7A3D",
+        "discount": 10,
+        "isTrending": false,
+        "originalPrice": 9444
       },
       {
         "id": "new-15",
-        "slug": "chanderi-cotton-kurti",
         "name": "Dupattas Chanderi Anarkali",
-        "price": 9000,
-        "originalPrice": 10588,
-        "image": "/images/new-3.jpg",
-        "color": "Navy",
-        "colorHex": "#1E3A8A",
-        "category": "Dupattas",
-        "discount": 15,
-        "isNew": false,
-        "isTrending": true,
-        "inStock": true,
+        "slug": "chanderi-cotton-kurti",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Navy",
+        "image": "/images/new-3.jpg",
+        "isNew": false,
+        "price": 9000,
+        "inStock": true,
+        "category": "Dupattas",
+        "colorHex": "#1E3A8A",
+        "discount": 15,
+        "isTrending": true,
+        "originalPrice": 10588
       },
       {
         "id": "new-16",
-        "slug": "gota-patti-kurta",
         "name": "Gowns Handloom Co-ord Set",
-        "price": 9500,
-        "originalPrice": 11875,
-        "image": "/images/new-4.jpg",
-        "color": "Gold",
-        "colorHex": "#C9A84C",
-        "category": "Gowns",
-        "discount": 20,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "gota-patti-kurta",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Gold",
+        "image": "/images/new-4.jpg",
+        "isNew": false,
+        "price": 9500,
+        "inStock": true,
+        "category": "Gowns",
+        "colorHex": "#C9A84C",
+        "discount": 20,
+        "isTrending": false,
+        "originalPrice": 11875
       },
       {
         "id": "new-17",
-        "slug": "chiffon-anarkali-set",
         "name": "Co-ords Silk Saree",
-        "price": 10000,
-        "originalPrice": 13333,
-        "image": "/images/new-5.jpg",
-        "color": "Ivory",
-        "colorHex": "#FFFFF0",
-        "category": "Co-ords",
-        "discount": 25,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "chiffon-anarkali-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Ivory",
+        "image": "/images/new-5.jpg",
+        "isNew": false,
+        "price": 10000,
+        "inStock": true,
+        "category": "Co-ords",
+        "colorHex": "#FFFFF0",
+        "discount": 25,
+        "isTrending": false,
+        "originalPrice": 13333
       },
       {
         "id": "new-18",
-        "slug": "silk-palazzo-set",
         "name": "Accessories Cotton Lehenga Set",
-        "price": 10500,
-        "originalPrice": 15000,
-        "image": "/images/new-6.jpg",
-        "color": "Sage",
-        "colorHex": "#8A9A5B",
-        "category": "Accessories",
-        "discount": 30,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "silk-palazzo-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Sage",
+        "image": "/images/new-6.jpg",
+        "isNew": false,
+        "price": 10500,
+        "inStock": true,
+        "category": "Accessories",
+        "colorHex": "#8A9A5B",
+        "discount": 30,
+        "isTrending": false,
+        "originalPrice": 15000
       },
       {
         "id": "new-19",
-        "slug": "sharara-set-navy",
         "name": "All Chiffon Kurti",
-        "price": 11000,
-        "originalPrice": 11000,
-        "image": "/images/new-7.jpg",
-        "color": "Lavender",
-        "colorHex": "#967BB6",
-        "category": "All",
-        "discount": 0,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "sharara-set-navy",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Lavender",
+        "image": "/images/new-7.jpg",
+        "isNew": false,
+        "price": 11000,
+        "inStock": true,
+        "category": "All",
+        "colorHex": "#967BB6",
+        "discount": 0,
+        "isTrending": false,
+        "originalPrice": 11000
       },
       {
         "id": "new-20",
-        "slug": "mirror-work-lehenga",
         "name": "Sarees Organza Salwar Suit",
-        "price": 11500,
-        "originalPrice": 12778,
-        "image": "/images/new-8.jpg",
-        "color": "Coral",
-        "colorHex": "#FF6F61",
-        "category": "Sarees",
-        "discount": 10,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "mirror-work-lehenga",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Coral",
+        "image": "/images/new-8.jpg",
+        "isNew": false,
+        "price": 11500,
+        "inStock": true,
+        "category": "Sarees",
+        "colorHex": "#FF6F61",
+        "discount": 10,
+        "isTrending": false,
+        "originalPrice": 12778
       },
       {
         "id": "new-22",
-        "slug": "banarasi-tissue-saree",
         "name": "Kurtis Banarasi Gown",
-        "price": 12500,
-        "originalPrice": 15625,
-        "image": "/images/new-10.jpg",
-        "color": "Rose",
-        "colorHex": "#FF66CC",
-        "category": "Kurtis",
-        "discount": 20,
-        "isNew": false,
-        "isTrending": true,
-        "inStock": true,
+        "slug": "banarasi-tissue-saree",
         "tags": [
           "Handwoven",
           "Natural Dyes"
-        ]
+        ],
+        "color": "Rose",
+        "image": "/images/new-10.jpg",
+        "isNew": false,
+        "price": 12500,
+        "inStock": true,
+        "category": "Kurtis",
+        "colorHex": "#FF66CC",
+        "discount": 20,
+        "isTrending": true,
+        "originalPrice": 15625
       },
       {
         "id": "new-21",
-        "slug": "mulberry-silk-saree",
         "name": "Lehengas Velvet Dupatta",
-        "price": 12000,
-        "originalPrice": 14118,
-        "image": "/images/new-9.jpg",
-        "color": "Charcoal",
-        "colorHex": "#36454F",
-        "category": "Lehengas",
-        "discount": 15,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": false,
+        "slug": "mulberry-silk-saree",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Charcoal",
+        "image": "/images/new-9.jpg",
+        "isNew": false,
+        "price": 12000,
+        "inStock": false,
+        "category": "Lehengas",
+        "colorHex": "#36454F",
+        "discount": 15,
+        "isTrending": false,
+        "originalPrice": 14118
       },
       {
         "id": "new-23",
-        "slug": "organza-saree-set",
         "name": "Salwars Chanderi Anarkali",
-        "price": 13000,
-        "originalPrice": 17333,
-        "image": "/images/new-11.jpg",
-        "color": "Teal",
-        "colorHex": "#008080",
-        "category": "Salwars",
-        "discount": 25,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "organza-saree-set",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made"
-        ]
+        ],
+        "color": "Teal",
+        "image": "/images/new-11.jpg",
+        "isNew": false,
+        "price": 13000,
+        "inStock": true,
+        "category": "Salwars",
+        "colorHex": "#008080",
+        "discount": 25,
+        "isTrending": false,
+        "originalPrice": 17333
       },
       {
         "id": "new-24",
-        "slug": "embroidered-dupatta",
         "name": "Dupattas Handloom Co-ord Set",
-        "price": 13500,
-        "originalPrice": 19286,
-        "image": "/images/new-12.jpg",
-        "color": "Amber",
-        "colorHex": "#FFBF00",
-        "category": "Dupattas",
-        "discount": 30,
-        "isNew": false,
-        "isTrending": false,
-        "inStock": true,
+        "slug": "embroidered-dupatta",
         "tags": [
           "Handwoven",
           "Natural Dyes",
           "Artisan Made",
           "Limited Edition"
-        ]
+        ],
+        "color": "Amber",
+        "image": "/images/new-12.jpg",
+        "isNew": false,
+        "price": 13500,
+        "inStock": true,
+        "category": "Dupattas",
+        "colorHex": "#FFBF00",
+        "discount": 30,
+        "isTrending": false,
+        "originalPrice": 19286
       }
-    ]
+    ],
+    "_updated_at": "2026-11-22T07:19:49.297Z"
   },
   "sale-page": {
     "header": {
@@ -2104,85 +1962,86 @@
     "posts": [
       {
         "id": "ig-1",
-        "image_url": "/images/insta-1.jpg",
+        "likes": 1240,
         "handle": "@ananya_couture",
         "caption": "Hand-block printed Chanderi kurtis stacked and ready for festive season.",
-        "productName": "Hand-Block Printed Kurti",
+        "image_url": "/images/insta-1.jpg",
+        "isFeatured": true,
         "productLink": "/shop/kurtis",
-        "likes": 1240,
-        "isFeatured": true
+        "productName": "Hand-Block Printed Kurti"
       },
       {
         "id": "ig-2",
-        "image_url": "/images/insta-2.jpg",
+        "likes": 2180,
         "handle": "@meera_styling",
         "caption": "Twin regal ensembles: Emerald Chanderi Anarkali & Teal Sharara Set.",
-        "productName": "Emerald Velvet & Silk Sharara",
+        "image_url": "/images/insta-2.jpg",
+        "isFeatured": true,
         "productLink": "/shop/salwars",
-        "likes": 2180,
-        "isFeatured": true
+        "productName": "Emerald Velvet & Silk Sharara"
       },
       {
         "id": "ig-3",
-        "image_url": "/images/insta-3.jpg",
+        "likes": 3450,
         "handle": "@divya_weddings",
         "caption": "Royal Crimson Bridal Zardozi Lehenga in palace courtyard glow.",
-        "productName": "Royal Crimson Bridal Lehenga",
+        "image_url": "/images/insta-3.jpg",
+        "isFeatured": true,
         "productLink": "/shop/lehengas",
-        "likes": 3450,
-        "isFeatured": true
+        "productName": "Royal Crimson Bridal Lehenga"
       },
       {
         "id": "ig-4",
-        "image_url": "/images/insta-4.jpg",
+        "likes": 1890,
         "handle": "@kavita_drapes",
         "caption": "Timeless temple heritage in peacock blue Banarasi tissue saree.",
-        "productName": "Peacock Blue Banarasi Saree",
+        "image_url": "/images/insta-4.jpg",
+        "isFeatured": true,
         "productLink": "/shop/sarees",
-        "likes": 1890,
-        "isFeatured": true
+        "productName": "Peacock Blue Banarasi Saree"
       },
       {
         "id": "ig-5",
-        "image_url": "/images/insta-5.jpg",
+        "likes": 980,
         "handle": "@shreya_accents",
         "caption": "A kaleidoscope of hand-embroidered phulkari & gota patti dupattas.",
-        "productName": "Royal Gold Banarasi Dupatta",
+        "image_url": "/images/insta-5.jpg",
+        "isFeatured": false,
         "productLink": "/shop/dupattas",
-        "likes": 980,
-        "isFeatured": false
+        "productName": "Royal Gold Banarasi Dupatta"
       },
       {
         "id": "ig-6",
-        "image_url": "/images/insta-6.jpg",
+        "likes": 2840,
         "handle": "@vidhya_atelier",
         "caption": "From sketch to drape: handloom silk saree styled at the Angelika studio.",
-        "productName": "Heritage Kanjivaram Silk Saree",
+        "image_url": "/images/insta-6.jpg",
+        "isFeatured": true,
         "productLink": "/shop/sarees",
-        "likes": 2840,
-        "isFeatured": true
+        "productName": "Heritage Kanjivaram Silk Saree"
       },
       {
         "id": "ig-7",
-        "image_url": "/images/insta-7.jpg",
+        "likes": 4120,
         "handle": "@artisan_stories",
         "caption": "Generations of mastery: master weaver on the pit loom weaving pure zari silk.",
-        "productName": "Handloom Zari Silk Edit",
+        "image_url": "/images/insta-7.jpg",
+        "isFeatured": true,
         "productLink": "/shop",
-        "likes": 4120,
-        "isFeatured": true
+        "productName": "Handloom Zari Silk Edit"
       },
       {
         "id": "ig-8",
-        "image_url": "/images/insta-8.jpg",
+        "likes": 1560,
         "handle": "@priya_lifestyle",
         "caption": "Subtle textures and earthy palettes. Handcrafted luxury made for everyday grace.",
-        "productName": "Chanderi Cotton Kurti Set",
+        "image_url": "/images/insta-8.jpg",
+        "isFeatured": false,
         "productLink": "/shop/kurtis",
-        "likes": 1560,
-        "isFeatured": false
+        "productName": "Chanderi Cotton Kurti Set"
       }
-    ]
+    ],
+    "_updated_at": "2026-11-21T12:56:36.624Z"
   },
   "privacy-policy-page": {
     "badge": "Legal & Policy",
@@ -2342,40 +2201,40 @@
       "label": "COLLECTIONS:",
       "items": [
         {
-          "slug": "",
+          "href": "/shop",
           "name": "All Collections",
-          "image": "/images/hero-new-couture.jpg",
-          "href": "/shop"
+          "slug": "",
+          "image": "/images/hero-new-couture.jpg"
         },
         {
-          "slug": "kurtis",
+          "href": "/shop/kurtis",
           "name": "Kurtis",
-          "image": "/images/collection-kurtis.jpg",
-          "href": "/shop/kurtis"
+          "slug": "kurtis",
+          "image": "/images/collection-kurtis.jpg"
         },
         {
-          "slug": "salwars",
+          "href": "/shop/salwars",
           "name": "Salwars",
-          "image": "/images/collection-salwars.jpg",
-          "href": "/shop/salwars"
+          "slug": "salwars",
+          "image": "/images/collection-salwars.jpg"
         },
         {
-          "slug": "lehengas",
+          "href": "/shop/lehengas",
           "name": "Lehengas",
-          "image": "/images/collection-lehengas.jpg",
-          "href": "/shop/lehengas"
+          "slug": "lehengas",
+          "image": "/images/collection-lehengas.jpg"
         },
         {
-          "slug": "sarees",
+          "href": "/shop/sarees",
           "name": "Sarees",
-          "image": "/images/collection-sarees.jpg",
-          "href": "/shop/sarees"
+          "slug": "sarees",
+          "image": "/images/collection-sarees.jpg"
         },
         {
-          "slug": "dupattas",
+          "href": "/shop/dupattas",
           "name": "Dupattas",
-          "image": "/images/collection-dupattas.jpg",
-          "href": "/shop/dupattas"
+          "slug": "dupattas",
+          "image": "/images/collection-dupattas.jpg"
         }
       ]
     },
@@ -2399,7 +2258,8 @@
       "metaDescription": "Explore the complete Angelika collection of handcrafted luxury ethnic wear, kurtis, sarees, lehengas, and dupattas."
     },
     "productsMode": "database",
-    "products": []
+    "products": [],
+    "_updated_at": "2026-11-22T05:58:08.098Z"
   },
   "about-page": {
     "hero": {
@@ -4268,7 +4128,7 @@
     "headingHighlight": "Love",
     "headingSuffix": ", Worn with Pride",
     "image": "/images/vidhya-story.jpg",
-    "imageAlt": "Vidhya in her atelier",
+    "imageAlt": "sssVidhya in her atelier",
     "storyParagraphs": [
       "Angelika Fashions was born from Vidhya's passion for preserving Indian textile heritage while creating contemporary silhouettes for the modern woman.",
       "Every piece in our collection is thoughtfully designed, from selecting the finest fabrics to collaborating with skilled artisans who bring generations of expertise to each stitch.",
@@ -4281,7 +4141,8 @@
     "whatsappCtaText": "Chat with Vidhya",
     "readStoryLink": "/about",
     "chatWhatsappLink": "https://wa.me/91XXXXXXXXXX?text=Hi%20Vidhya,%20I%20would%20like%20to%20know%20more",
-    "whatsappLink": "https://wa.me/91XXXXXXXXXX?text=Hi%20Vidhya,%20I'd%20like%20to%20know%20more%20about%20your%20journey"
+    "whatsappLink": "https://wa.me/91XXXXXXXXXX?text=Hi%20Vidhya,%20I'd%20like%20to%20know%20more%20about%20your%20journey",
+    "_updated_at": "2026-11-21T12:41:08.277Z"
   },
   "kurtis-page": {
     "badge": "HANDCRAFTED LUXURY EDIT",
@@ -4320,104 +4181,112 @@
     "productsMode": "custom",
     "products": [
       {
-        "id": "kp-1",
-        "name": "Kutch Ajrakh Modal Silk Kurti",
-        "category": "KURTIS",
-        "price": 4999,
-        "originalPrice": 5999,
-        "discount": 17,
-        "image": "/images/collection-kurtis.jpg",
+        "id": "980a6ba8-fb95-42fd-bedf-75ced1854b94",
         "href": "/product/kutch-ajrakh-modal-silk-kurti",
+        "name": "Kutch Ajrakh Modal Silk Kurti",
+        "slug": "kutch-ajrakh-modal-silk-kurti",
+        "image": "/images/products/kurti-ajrakh-1.jpg",
         "isNew": true,
-        "isVidhyasPick": true,
-        "fabric": "Silk",
+        "price": 4999,
+        "fabric": "Pure Modal Silk",
         "rating": 4.8,
-        "reviewCount": 12,
-        "inStock": true
-      },
-      {
-        "id": "kp-2",
-        "name": "Pristine White Shadow Work Lucknowi Kurti",
+        "inStock": true,
         "category": "KURTIS",
-        "price": 3999,
-        "originalPrice": 4799,
         "discount": 17,
-        "image": "/images/collection-lehengas.jpg",
-        "href": "/product/pristine-white-shadow-work-lucknowi-kurti",
-        "isNew": true,
-        "isVidhyasPick": false,
-        "fabric": "Cotton",
-        "rating": 4.8,
         "reviewCount": 12,
-        "inStock": true
-      },
-      {
-        "id": "kp-3",
-        "name": "Hand Block Printed Kurti",
-        "category": "KURTIS",
-        "price": 2499,
-        "originalPrice": 3299,
-        "discount": 24,
-        "image": "/images/collection-kurtis.jpg",
-        "href": "/product/hand-block-printed-kurti",
-        "isNew": true,
-        "isVidhyasPick": false,
-        "fabric": "Cotton",
-        "rating": 4.8,
-        "reviewCount": 12,
-        "inStock": true
-      },
-      {
-        "id": "kp-4",
-        "name": "Velvet Kurti Set",
-        "category": "KURTIS",
-        "price": 6999,
-        "originalPrice": 8499,
-        "discount": 18,
-        "image": "/images/cat-sarees.jpg",
-        "href": "/product/velvet-kurti-set",
-        "isNew": true,
         "isVidhyasPick": true,
+        "originalPrice": 5999
+      },
+      {
+        "id": "0d8eb7c9-a988-4678-a8ce-c1cca85f83b4",
+        "href": "/product/pristine-white-shadow-work-lucknowi-kurti",
+        "name": "Pristine White Shadow Work Lucknowi Kurti",
+        "slug": "pristine-white-shadow-work-lucknowi-kurti",
+        "image": "/images/products/kurti-lucknowi-1.jpg",
+        "isNew": false,
+        "price": 3990,
+        "fabric": "100% Breathable Mulmul Cotton",
+        "rating": 4.8,
+        "inStock": true,
+        "category": "KURTIS",
+        "discount": 17,
+        "reviewCount": 12,
+        "isVidhyasPick": false,
+        "originalPrice": 4799
+      },
+      {
+        "id": "97e26b09-9928-4d8f-8189-5a909e3f5cdd",
+        "href": "/product/hand-block-printed-kurti",
+        "name": "Hand Block Printed Kurti",
+        "slug": "hand-block-printed-kurti",
+        "image": "/images/products/kurti-block-print-1.jpg",
+        "isNew": false,
+        "price": 2499,
+        "fabric": "Cotton",
+        "rating": 4.8,
+        "inStock": true,
+        "category": "KURTIS",
+        "discount": 24,
+        "reviewCount": 12,
+        "isVidhyasPick": false,
+        "originalPrice": 3299
+      },
+      {
+        "id": "6159905b-4c7e-40f2-9ae9-8c0b9c971972",
+        "href": "/product/velvet-kurti-set",
+        "name": "Velvet Kurti Set",
+        "slug": "velvet-kurti-set",
+        "image": "/images/products/kurti-velvet-1.jpg",
+        "isNew": true,
+        "price": 6999,
         "fabric": "Velvet",
         "rating": 4.8,
+        "inStock": true,
+        "category": "KURTIS",
+        "discount": 18,
         "reviewCount": 12,
-        "inStock": true
+        "isVidhyasPick": true,
+        "originalPrice": 8499
       },
       {
-        "id": "kp-5",
-        "name": "Chanderi Cotton Kurti",
-        "category": "KURTIS",
-        "price": 3199,
-        "originalPrice": 3999,
-        "discount": 20,
-        "image": "/images/cat-kurtis.jpg",
+        "id": "c5ea58b5-a0b8-49b9-b431-a652cf288527",
         "href": "/product/chanderi-cotton-kurti",
-        "isNew": true,
-        "isVidhyasPick": false,
+        "name": "Chanderi Cotton Kurti",
+        "slug": "chanderi-cotton-kurti",
+        "image": "/images/products/kurti-chanderi-1.jpg",
+        "isNew": false,
+        "price": 3199,
         "fabric": "Chanderi",
         "rating": 4.8,
+        "inStock": true,
+        "category": "KURTIS",
+        "discount": 20,
         "reviewCount": 12,
-        "inStock": true
+        "isVidhyasPick": false,
+        "originalPrice": 3999
       },
       {
-        "id": "kp-6",
-        "name": "Gota Patti Kurta",
-        "category": "KURTIS",
-        "price": 4299,
-        "originalPrice": 5299,
-        "discount": 19,
-        "image": "/images/cat-lehengas.jpg",
+        "id": "b7577a20-4f2a-4cd2-a579-dd6890b629b1",
         "href": "/product/gota-patti-kurta",
-        "isNew": true,
-        "isVidhyasPick": false,
-        "fabric": "Cotton",
+        "name": "Gota Patti Kurta",
+        "slug": "gota-patti-kurta",
+        "image": "/images/products/kurti-gota-patti-1.jpg",
+        "isNew": false,
+        "price": 4299,
+        "fabric": "Cotton & Silk",
         "rating": 4.8,
+        "inStock": true,
+        "category": "KURTIS",
+        "discount": 19,
         "reviewCount": 12,
-        "inStock": true
+        "isVidhyasPick": false,
+        "originalPrice": 5299
       }
     ],
     "metaTitle": "Designer Kurtis and Tunics Online | Angelika Fashions",
-    "metaDescription": "Shop handcrafted Indian ethnic kurtis, anarkalis and tunics by Vidhya at Angelika Fashions. Pure Chanderi silk and mulmul cotton with express delivery."
+    "metaDescription": "Shop handcrafted Indian ethnic kurtis, anarkalis and tunics by Vidhya at Angelika Fashions. Pure Chanderi silk and mulmul cotton with express delivery.",
+    "_updated_at": "2026-11-22T10:27:23.589Z",
+    "_products_synced_at": "2026-11-22T10:27:23.589Z"
   },
   "footer": {
     "brandName": "Angelika",
@@ -4438,188 +4307,188 @@
     "socialTitle": "Connect With Us",
     "socialLinks": [
       {
-        "platform": "instagram",
         "href": "https://instagram.com/angelikafashions",
         "label": "Instagram",
         "handle": "@angelikafashions",
-        "enabled": true
+        "enabled": true,
+        "platform": "instagram"
       },
       {
-        "platform": "whatsapp",
         "href": "https://wa.me/919876543210",
         "label": "WhatsApp Concierge",
         "handle": "Chat with Vidhya",
-        "enabled": true
+        "enabled": true,
+        "platform": "whatsapp"
       },
       {
-        "platform": "facebook",
         "href": "https://facebook.com/angelikafashions",
         "label": "Facebook",
         "handle": "Angelika Fashions",
-        "enabled": true
+        "enabled": true,
+        "platform": "facebook"
       },
       {
-        "platform": "pinterest",
         "href": "https://pinterest.com/angelikafashions",
         "label": "Pinterest",
         "handle": "Angelika Haute Couture",
-        "enabled": true
+        "enabled": true,
+        "platform": "pinterest"
       },
       {
-        "platform": "youtube",
         "href": "https://youtube.com/angelikafashions",
         "label": "YouTube",
         "handle": "Angelika Atelier",
-        "enabled": true
+        "enabled": true,
+        "platform": "youtube"
       }
     ],
     "columns": [
       {
         "id": "col-shop",
-        "title": "Shop Collections",
         "links": [
           {
-            "label": "Handcrafted Kurtis",
-            "href": "/shop/kurtis"
+            "href": "/shop/kurtis",
+            "label": "Handcrafted Kurtis"
           },
           {
-            "label": "Salwars & Palazzo Sets",
-            "href": "/shop/salwars"
+            "href": "/shop/salwars",
+            "label": "Salwars & Palazzo Sets"
           },
           {
-            "label": "Bridal & Festive Lehengas",
-            "href": "/shop/lehengas"
+            "href": "/shop/lehengas",
+            "label": "Bridal & Festive Lehengas"
           },
           {
-            "label": "Pure Silk & Chanderi Sarees",
-            "href": "/shop/sarees"
+            "href": "/shop/sarees",
+            "label": "Pure Silk & Chanderi Sarees"
           },
           {
-            "label": "Artisanal Dupattas",
-            "href": "/shop/dupattas"
+            "href": "/shop/dupattas",
+            "label": "Artisanal Dupattas"
           },
           {
-            "label": "New Arrivals",
             "href": "/new-arrivals",
-            "badge": "New"
+            "badge": "New",
+            "label": "New Arrivals"
           },
           {
-            "label": "Vidhya's Curated Picks",
             "href": "/vidhyas-picks",
-            "badge": "Curated"
+            "badge": "Curated",
+            "label": "Vidhya's Curated Picks"
           },
           {
-            "label": "Festive Archive Sale",
             "href": "/sale",
-            "badge": "Sale"
+            "badge": "Sale",
+            "label": "Festive Archive Sale"
           }
-        ]
+        ],
+        "title": "Shop Collections"
       },
       {
         "id": "col-concierge",
-        "title": "Client Concierge",
         "links": [
           {
-            "label": "Track Your Order",
-            "href": "/track-order"
+            "href": "/track-order",
+            "label": "Track Your Order"
           },
           {
-            "label": "Shipping & Delivery Policy",
-            "href": "/shipping"
+            "href": "/shipping",
+            "label": "Shipping & Delivery Policy"
           },
           {
-            "label": "Returns & Size Exchanges",
-            "href": "/returns"
+            "href": "/returns",
+            "label": "Returns & Size Exchanges"
           },
           {
-            "label": "Interactive Size Finder",
-            "href": "/size-finder"
+            "href": "/size-finder",
+            "label": "Interactive Size Finder"
           },
           {
-            "label": "Garment Size Guide",
-            "href": "/size-guide"
+            "href": "/size-guide",
+            "label": "Garment Size Guide"
           },
           {
-            "label": "Frequently Asked Questions",
-            "href": "/faq"
+            "href": "/faq",
+            "label": "Frequently Asked Questions"
           },
           {
-            "label": "Contact Our Concierge",
-            "href": "/contact"
+            "href": "/contact",
+            "label": "Contact Our Concierge"
           },
           {
-            "label": "Wholesale & B2B Inquiries",
-            "href": "/wholesale"
+            "href": "/wholesale",
+            "label": "Wholesale & B2B Inquiries"
           }
-        ]
+        ],
+        "title": "Client Concierge"
       },
       {
         "id": "col-story",
-        "title": "The Atelier Story",
         "links": [
           {
-            "label": "Our Heritage & Philosophy",
-            "href": "/about"
+            "href": "/about",
+            "label": "Our Heritage & Philosophy"
           },
           {
-            "label": "Meet Designer Vidhya",
-            "href": "/about/vidhya"
+            "href": "/about/vidhya",
+            "label": "Meet Designer Vidhya"
           },
           {
-            "label": "Master Weaving Traditions",
-            "href": "/about#craft"
+            "href": "/about#craft",
+            "label": "Master Weaving Traditions"
           },
           {
-            "label": "Ethical & Sustainable Craft",
-            "href": "/about#sustainability"
+            "href": "/about#sustainability",
+            "label": "Ethical & Sustainable Craft"
           },
           {
-            "label": "Editorial Style Journal",
-            "href": "/new-arrivals"
+            "href": "/new-arrivals",
+            "label": "Editorial Style Journal"
           },
           {
-            "label": "Press & Celebrity Spotlights",
-            "href": "/about#press"
+            "href": "/about#press",
+            "label": "Press & Celebrity Spotlights"
           },
           {
-            "label": "Careers at Angelika",
-            "href": "/contact?subject=careers"
+            "href": "/contact?subject=careers",
+            "label": "Careers at Angelika"
           }
-        ]
+        ],
+        "title": "The Atelier Story"
       },
       {
         "id": "col-trust",
-        "title": "Policies & Trust",
         "links": [
           {
-            "label": "Privacy Policy",
-            "href": "/privacy"
+            "href": "/privacy",
+            "label": "Privacy Policy"
           },
           {
-            "label": "Terms of Service",
-            "href": "/terms"
+            "href": "/terms",
+            "label": "Terms of Service"
           },
           {
-            "label": "Cookie Policy",
-            "href": "/cookies"
+            "href": "/cookies",
+            "label": "Cookie Policy"
           },
           {
-            "label": "Accessibility Commitment",
-            "href": "/accessibility"
+            "href": "/accessibility",
+            "label": "Accessibility Commitment"
           },
           {
-            "label": "Client Account & Profile",
-            "href": "/account"
+            "href": "/account",
+            "label": "Client Account & Profile"
           },
           {
-            "label": "My Saved Wishlist",
-            "href": "/wishlist"
+            "href": "/wishlist",
+            "label": "My Saved Wishlist"
           },
           {
-            "label": "100% Silk Mark Authenticity",
-            "href": "/about#authenticity"
+            "href": "/about#authenticity",
+            "label": "100% Silk Mark Authenticity"
           }
-        ]
+        ],
+        "title": "Policies & Trust"
       }
     ],
     "paymentLabel": "Payment Options:",
@@ -4635,26 +4504,26 @@
     "trustBadges": [
       {
         "id": "tb-ssl",
-        "text": "256-Bit SSL Encrypted Checkout",
         "icon": "ssl",
+        "text": "256-Bit SSL Encrypted Checkout",
         "enabled": true
       },
       {
         "id": "tb-handloom",
-        "text": "100% Certified Authentic Handloom",
         "icon": "handloom",
+        "text": "100% Certified Authentic Handloom",
         "enabled": true
       },
       {
         "id": "tb-shipping",
-        "text": "Pan-India Express & Global Shipping",
         "icon": "shipping",
+        "text": "Pan-India Express & Global Shipping",
         "enabled": true
       },
       {
         "id": "tb-exchange",
-        "text": "7-Day Complimentary Size Exchange",
         "icon": "exchange",
+        "text": "7-Day Complimentary Size Exchange",
         "enabled": true
       }
     ],
@@ -4663,22 +4532,23 @@
     "scrollTopText": "Top",
     "bottomLinks": [
       {
-        "label": "Privacy",
-        "href": "/privacy"
+        "href": "/privacy",
+        "label": "Privacy"
       },
       {
-        "label": "Terms",
-        "href": "/terms"
+        "href": "/terms",
+        "label": "Terms"
       },
       {
-        "label": "Cookies",
-        "href": "/cookies"
+        "href": "/cookies",
+        "label": "Cookies"
       },
       {
-        "label": "Accessibility",
-        "href": "/accessibility"
+        "href": "/accessibility",
+        "label": "Accessibility"
       }
-    ]
+    ],
+    "_updated_at": "2026-11-22T04:58:18.128Z"
   },
   "newsletter": {
     "title": "Join the Angelika Circle",

@@ -575,7 +575,11 @@ export default function CheckoutPage() {
       const result = await createOrder(orderData);
 
       if (!result.success) {
-        setError(result.error || 'Failed to place order');
+        let errMsg = result.error || 'Failed to place order';
+        if (errMsg.toLowerCase().includes('cashfree') && errMsg.toLowerCase().includes('not configured')) {
+          errMsg += ' Please select Cash on Delivery (COD) in Step 2 to complete your order.';
+        }
+        setError(errMsg);
         setIsProcessing(false);
         return;
       }
@@ -1457,7 +1461,7 @@ export default function CheckoutPage() {
                                     {selectedPayment === 'cod' ? 'Cash on Delivery' : 'Online Payment (UPI, Cards, NetBanking)'}
                                   </p>
                                   <p className="text-xs text-[var(--color-slate)]">
-                                    {selectedPayment === 'cod' ? 'Handling fee of ₹49 applies' : '100% Encrypted via Razorpay'}
+                                    {selectedPayment === 'cod' ? 'Handling fee of ₹49 applies' : '100% Encrypted via Cashfree'}
                                   </p>
                                 </div>
                               </div>

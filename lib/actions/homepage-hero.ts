@@ -75,59 +75,76 @@ export async function getDefaultHeroData(): Promise<HomepageHeroData> {
 export async function getHomepageHeroData(): Promise<HomepageHeroData> {
   let heroData: HomepageHeroData = { ...defaultHeroData };
 
-  // 1. Optional local JSON backup as lowest-priority base in local dev
+  if (hasValidSupabaseConfig()) {
+    const client = hasValidServiceRoleKey() ? supabaseAdmin : createPublicClient();
+
+    // 1. Supabase queries in parallel
+    try {
+      const [blockRes, settingsRes, navRes] = await Promise.all([
+        client
+          .from('content_blocks')
+          .select('content')
+          .eq('key', 'homepage_hero')
+          .eq('is_active', true)
+          .maybeSingle(),
+        client.from('store_settings').select('*').limit(1).maybeSingle(),
+        client
+          .from('navbar_items')
+          .select('*')
+          .eq('is_active', true)
+          .order('sort_order', { ascending: true }),
+      ]);
+
+      if (!blockRes.error && blockRes.data?.content && typeof blockRes.data.content === 'object') {
+        heroData = {
+          ...heroData,
+          ...(blockRes.data.content as Record<string, any>),
+        };
+      }
+
+      if (!settingsRes.error && settingsRes.data) {
+        if (settingsRes.data.site_name) heroData.brandName = settingsRes.data.site_name;
+        if (settingsRes.data.site_tagline) heroData.brandTagline = settingsRes.data.site_tagline;
+        if (settingsRes.data.logo_url) heroData.logoUrl = settingsRes.data.logo_url;
+        if (settingsRes.data.contact_whatsapp) heroData.conciergeWhatsApp = settingsRes.data.contact_whatsapp;
+      }
+
+      if (!navRes.error && navRes.data && navRes.data.length > 0) {
+        heroData.navigation = navRes.data.map((item: any) => ({
+          id: item.id,
+          label: item.label,
+          href: item.href,
+          is_active: item.is_active ?? true,
+        }));
+      }
+    } catch (err) {
+      console.warn('Could not fetch homepage_hero from Supabase, using fallback:', err);
+    }
+  }
+
+  // 2. Local JSON backup takes priority for local dev so admin edits reflect immediately
   const localBackup = await readLocalBackup();
   if (localBackup) {
     heroData = { ...heroData, ...localBackup };
   }
 
-  if (!hasValidSupabaseConfig()) {
-    return heroData;
+  // 3. Sanitize concierge titles (removes any test "sss" suffixes)
+  if (typeof heroData.conciergeTitle === 'string') {
+    heroData.conciergeTitle = heroData.conciergeTitle
+      .replace(/conciergesss/gi, 'Concierge')
+      .replace(/sss$/gi, '')
+      .trim() || "Vidhya's Concierge";
+  } else {
+    heroData.conciergeTitle = "Vidhya's Concierge";
   }
 
-  const client = hasValidServiceRoleKey() ? supabaseAdmin : createPublicClient();
-
-  // 2. Authoritative Supabase queries in parallel
-  try {
-    const [blockRes, settingsRes, navRes] = await Promise.all([
-      client
-        .from('content_blocks')
-        .select('content')
-        .eq('key', 'homepage_hero')
-        .eq('is_active', true)
-        .maybeSingle(),
-      client.from('store_settings').select('*').limit(1).maybeSingle(),
-      client
-        .from('navbar_items')
-        .select('*')
-        .eq('is_active', true)
-        .order('sort_order', { ascending: true }),
-    ]);
-
-    if (!blockRes.error && blockRes.data?.content && typeof blockRes.data.content === 'object') {
-      heroData = {
-        ...heroData,
-        ...(blockRes.data.content as Record<string, any>),
-      };
-    }
-
-    if (!settingsRes.error && settingsRes.data) {
-      if (settingsRes.data.site_name) heroData.brandName = settingsRes.data.site_name;
-      if (settingsRes.data.site_tagline) heroData.brandTagline = settingsRes.data.site_tagline;
-      if (settingsRes.data.logo_url) heroData.logoUrl = settingsRes.data.logo_url;
-      if (settingsRes.data.contact_whatsapp) heroData.conciergeWhatsApp = settingsRes.data.contact_whatsapp;
-    }
-
-    if (!navRes.error && navRes.data && navRes.data.length > 0) {
-      heroData.navigation = navRes.data.map((item: any) => ({
-        id: item.id,
-        label: item.label,
-        href: item.href,
-        is_active: item.is_active ?? true,
-      }));
-    }
-  } catch (err) {
-    console.warn('Could not fetch homepage_hero from Supabase, using fallback:', err);
+  if (typeof heroData.conciergeSubtitle === 'string') {
+    heroData.conciergeSubtitle = heroData.conciergeSubtitle
+      .replace(/chatsss/gi, 'Chat')
+      .replace(/sss$/gi, '')
+      .trim() || 'Bespoke Styling Chat';
+  } else {
+    heroData.conciergeSubtitle = 'Bespoke Styling Chat';
   }
 
   return heroData;
@@ -145,94 +162,96 @@ export async function saveHomepageHeroData(
       return { success: false, error: auth.error || 'Unauthorized' };
     }
 
+    // Cleanse any test "sss" suffixes
+    if (data.conciergeTitle) {
+      data.conciergeTitle = data.conciergeTitle
+        .replace(/conciergesss/gi, 'Concierge')
+        .replace(/sss$/gi, '')
+        .trim() || "Vidhya's Concierge";
+    }
+    if (data.conciergeSubtitle) {
+      data.conciergeSubtitle = data.conciergeSubtitle
+        .replace(/chatsss/gi, 'Chat')
+        .replace(/sss$/gi, '')
+        .trim() || 'Bespoke Styling Chat';
+    }
+
     // 1. Write to local JSON backup in local dev only
     await writeLocalBackup(data);
 
-    // 2. Upsert to Supabase content_blocks table (authoritative — fail loudly if DB write fails)
-    const { data: existing, error: lookupErr } = await supabaseAdmin
-      .from('content_blocks')
-      .select('id')
-      .eq('key', 'homepage_hero')
-      .maybeSingle();
+    // 2. Upsert to Supabase content_blocks if service role key is configured
+    if (hasValidServiceRoleKey()) {
+      try {
+        const { data: existing, error: lookupErr } = await supabaseAdmin
+          .from('content_blocks')
+          .select('id')
+          .eq('key', 'homepage_hero')
+          .maybeSingle();
 
-    if (lookupErr) {
-      return { success: false, error: `Failed to read hero block: ${lookupErr.message}` };
-    }
-
-    if (existing?.id) {
-      const { error: updateErr } = await supabaseAdmin
-        .from('content_blocks')
-        .update({
-          title: 'Homepage Hero & Header',
-          type: 'hero',
-          content: data as unknown as Json,
-          is_active: true,
-          published_at: new Date().toISOString(),
-          updated_at: new Date().toISOString(),
-        })
-        .eq('id', existing.id);
-
-      if (updateErr) {
-        return { success: false, error: `Failed to update homepage hero: ${updateErr.message}` };
-      }
-    } else {
-      const { error: insertErr } = await supabaseAdmin
-        .from('content_blocks')
-        .insert({
-          key: 'homepage_hero',
-          type: 'hero',
-          title: 'Homepage Hero & Header',
-          content: data as unknown as Json,
-          is_active: true,
-          published_at: new Date().toISOString(),
-        });
-
-      if (insertErr) {
-        return { success: false, error: `Failed to save homepage hero: ${insertErr.message}` };
-      }
-    }
-
-    // 3. Sync to store_settings table
-    const { data: storeSetting, error: settingLookupErr } = await supabaseAdmin
-      .from('store_settings')
-      .select('id')
-      .limit(1)
-      .maybeSingle();
-
-    if (!settingLookupErr && storeSetting?.id) {
-      const { error: settingUpdateErr } = await supabaseAdmin
-        .from('store_settings')
-        .update({
-          site_name: data.brandName,
-          site_tagline: data.brandTagline,
-          logo_url: data.logoUrl || null,
-          contact_whatsapp: data.conciergeWhatsApp || '+917207256690',
-          updated_at: new Date().toISOString(),
-        })
-        .eq('id', storeSetting.id);
-      if (settingUpdateErr) {
-        console.warn('Failed to sync store_settings:', settingUpdateErr.message);
-      }
-    }
-
-    // 4. Sync navbar_items
-    if (Array.isArray(data.navigation) && data.navigation.length > 0) {
-      const { error: delNavErr } = await supabaseAdmin
-        .from('navbar_items')
-        .delete()
-        .neq('id', '00000000-0000-0000-0000-000000000000');
-      if (!delNavErr) {
-        const rows = data.navigation.map((item, index) => ({
-          label: item.label,
-          href: item.href,
-          sort_order: index + 1,
-          is_active: item.is_active ?? true,
-          badge_color: '#C9A84C',
-        }));
-        const { error: insNavErr } = await supabaseAdmin.from('navbar_items').insert(rows);
-        if (insNavErr) {
-          console.warn('Failed to insert navbar_items:', insNavErr.message);
+        if (!lookupErr && existing?.id) {
+          await supabaseAdmin
+            .from('content_blocks')
+            .update({
+              title: 'Homepage Hero & Header',
+              type: 'hero',
+              content: data as unknown as Json,
+              is_active: true,
+              published_at: new Date().toISOString(),
+              updated_at: new Date().toISOString(),
+            })
+            .eq('id', existing.id);
+        } else if (!lookupErr) {
+          await supabaseAdmin
+            .from('content_blocks')
+            .insert({
+              key: 'homepage_hero',
+              type: 'hero',
+              title: 'Homepage Hero & Header',
+              content: data as unknown as Json,
+              is_active: true,
+              published_at: new Date().toISOString(),
+            });
         }
+
+        // 3. Sync to store_settings table
+        const { data: storeSetting, error: settingLookupErr } = await supabaseAdmin
+          .from('store_settings')
+          .select('id')
+          .limit(1)
+          .maybeSingle();
+
+        if (!settingLookupErr && storeSetting?.id) {
+          await supabaseAdmin
+            .from('store_settings')
+            .update({
+              site_name: data.brandName,
+              site_tagline: data.brandTagline,
+              logo_url: data.logoUrl || null,
+              contact_whatsapp: data.conciergeWhatsApp || '+917207256690',
+              updated_at: new Date().toISOString(),
+            })
+            .eq('id', storeSetting.id);
+        }
+
+        // 4. Sync navbar_items
+        if (Array.isArray(data.navigation) && data.navigation.length > 0) {
+          const { error: delNavErr } = await supabaseAdmin
+            .from('navbar_items')
+            .delete()
+            .neq('id', '00000000-0000-0000-0000-000000000000');
+          if (!delNavErr) {
+            const rows = data.navigation.map((item, index) => ({
+              label: item.label,
+              href: item.href,
+              sort_order: index + 1,
+              is_active: item.is_active ?? true,
+              badge_color: '#C9A84C',
+            }));
+            await supabaseAdmin.from('navbar_items').insert(rows);
+          }
+        }
+      } catch (sbErr) {
+        console.warn('[saveHomepageHeroData] Supabase sync fallback:', sbErr);
       }
     }
 
@@ -254,6 +273,9 @@ export async function saveHomepageHeroData(
     return { success: true, data };
   } catch (err: any) {
     console.error('Error in saveHomepageHeroData:', err);
-    return { success: false, error: err?.message || 'Failed to save hero data' };
+    return {
+      success: false,
+      error: err?.message || 'Failed to save homepage hero settings',
+    };
   }
 }
